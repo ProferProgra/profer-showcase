@@ -125,9 +125,17 @@
 - **Данные и документы** — Excel, аналитика, презентации и PDF.
 - **Фото, видео и графика** — обработка, рекламные материалы и motion-дизайн.
 
-## Работы с основного сайта
+## Из портфолио с основного сайта
 
-Помимо открытой лаборатории, на [официальном сайте Profer](https://modern-works-catalog-45.dociledoor16.chatgpt.site/) представлены визуальные и цифровые работы: FORMA, ОСИ, Книжный компас, Финансовая аналитика, Маяк, Город на велосипеде, NORD и другие. [Синий час — motion-кейс](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/new-motion-glass.html).
+Оригинальные обложки пяти публичных концептов. Нажмите на изображение, чтобы открыть соответствующую работу на официальном сайте.
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-obem.html"><img width="100%" src="assets/portfolio/v9-obem-cover.webp" alt="ОБЪЁМ — студия серебра"></a><h3>ОБЪЁМ — студия серебра</h3><p>Минималистичный ювелирный бутик: каталог, фильтры, избранное и корзина.</p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-obem.html"><strong>Открыть работу</strong></a></td><td width="50%" valign="top"><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-restore.html"><img width="100%" src="assets/portfolio/v9-site-restore-cover.webp" alt="СЛОЙ — архитектурная реставрация"></a><h3>СЛОЙ — архитектурная реставрация</h3><p>Архив материалов, фильтрация объектов и интерактивный план реставрации.</p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-restore.html"><strong>Открыть работу</strong></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-sverka.html"><img width="100%" src="assets/portfolio/v9-sverka-cover.webp" alt="Сверка — сопоставление реестров"></a><h3>Сверка — сопоставление реестров</h3><p>Инструмент проверки расхождений и дублей с экспортом CSV.</p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-sverka.html"><strong>Открыть работу</strong></a></td><td width="50%" valign="top"><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-falts.html"><img width="100%" src="assets/portfolio/v9-falts-cover.webp" alt="ФАЛЬЦ — переплётная мастерская"></a><h3>ФАЛЬЦ — переплётная мастерская</h3><p>Геометрическая айдентика на основе сгиба бумаги и фирменные носители.</p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-falts.html"><strong>Открыть работу</strong></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/new-motion-film.html"><img width="100%" src="assets/portfolio/v8-cover-new-motion-film.webp" alt="Ночь. Город. Свет."></a><h3>Ночь. Город. Свет.</h3><p>Самостоятельная демонстрационная motion-сцена с городским светом.</p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/new-motion-film.html"><strong>Открыть работу</strong></a></td><td width="50%"><h3>Полное портфолио</h3><p>Все категории и работы студии.</p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/#catalog"><strong>Открыть каталог</strong></a></td></tr>
+</table>
+
+[Синий час — motion-кейс](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/new-motion-glass.html) · [Все работы студии](https://modern-works-catalog-45.dociledoor16.chatgpt.site/#catalog)
 
 ## Начнём проект
 
