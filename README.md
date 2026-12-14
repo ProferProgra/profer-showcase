@@ -34,23 +34,31 @@
 
 <table>
 <tr>
-  <td width="33%" valign="top">
+  <td width="50%" valign="top">
     <a href="https://proferprogra.github.io/profer-showcase/demos/forma.html"><img src="assets/showcase-forma.svg" alt="Forma Lab — превью каталога" width="100%"></a>
     <h3>Forma Lab</h3>
     <p>Каталог мебели: адаптивный интерфейс, фильтры, избранное.</p>
     <a href="https://proferprogra.github.io/profer-showcase/demos/forma.html"><strong>Открыть демо</strong></a> · <a href="demos/forma.html">Код</a>
   </td>
-  <td width="33%" valign="top">
+  <td width="50%" valign="top">
     <a href="https://proferprogra.github.io/profer-showcase/demos/pulse.html"><img src="assets/showcase-pulse.svg" alt="Pulse Ledger — финансовая панель" width="100%"></a>
     <h3>Pulse Ledger</h3>
     <p>Аналитическая панель: график, итоги бюджета и операции.</p>
     <a href="https://proferprogra.github.io/profer-showcase/demos/pulse.html"><strong>Открыть демо</strong></a> · <a href="demos/pulse.html">Код</a>
   </td>
-  <td width="33%" valign="top">
+</tr>
+<tr>
+  <td width="50%" valign="top">
     <a href="https://proferprogra.github.io/profer-showcase/demos/brief.html"><img src="assets/showcase-brief.svg" alt="Brief Studio — конфигуратор" width="100%"></a>
     <h3>Brief Studio</h3>
     <p>Конфигуратор проекта: параметры, расчёт и выгрузка брифа.</p>
     <a href="https://proferprogra.github.io/profer-showcase/demos/brief.html"><strong>Открыть демо</strong></a> · <a href="demos/brief.html">Код</a>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://proferprogra.github.io/profer-showcase/demos/brand.html"><img src="assets/showcase-brand.svg" alt="Brand Atelier — интерактивная лаборатория стиля" width="100%"></a>
+    <h3>Brand Atelier</h3>
+    <p>Лаборатория айдентики: палитры, типографика, компоненты и экспорт CSS-токенов.</p>
+    <a href="https://proferprogra.github.io/profer-showcase/demos/brand.html"><strong>Попробовать</strong></a> · <a href="demos/brand.html">Код</a>
   </td>
 </tr>
 </table>
