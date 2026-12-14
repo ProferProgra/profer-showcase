@@ -1,13 +1,20 @@
 <div align="center">
-  <img src="assets/profer-banner.svg" alt="PROFER — Selected Works" width="100%">
+  <a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><img src="assets/profer-banner.svg" alt="Profer Studio — открыть официальный сайт" width="100%"></a>
   <h1>Profer Studio</h1>
   <p><strong>Дизайн. Разработка. Цифровые решения.</strong></p>
   <p>Публичная витрина работ и интерактивных концептов студии.</p>
-  <p>
-    <a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><strong>Официальный сайт</strong></a> &nbsp;·&nbsp;
-    <a href="https://proferprogra.github.io/profer-showcase/"><strong>Попробовать демо</strong></a> &nbsp;·&nbsp;
-    <a href="#selected-works"><strong>Примеры работ</strong></a>
-  </p>
+  <p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><strong>Официальный сайт студии</strong></a></p>
+  <p>Выберите, с чего начать:</p>
+  <table>
+    <tr>
+      <td width="50%"><a href="#selected-works"><img src="assets/nav-works.svg" width="100%" alt="Работы — посмотреть проекты"></a></td>
+      <td width="50%"><a href="#studio-services"><img src="assets/nav-services.svg" width="100%" alt="Услуги — выбрать направление"></a></td>
+    </tr>
+    <tr>
+      <td width="50%"><a href="https://proferprogra.github.io/profer-showcase/"><img src="assets/nav-demos.svg" width="100%" alt="Демо в браузере — попробовать самому"></a></td>
+      <td width="50%"><a href="#start-project"><img src="assets/nav-contact.svg" width="100%" alt="Обсудить проект — бриф и контакты"></a></td>
+    </tr>
+  </table>
 </div>
 
 ---
@@ -18,13 +25,52 @@
 
 <img src="assets/studio-craft.svg" width="100%" alt="Три направления: цифровые продукты, визуальная айдентика, прикладные системы">
 
-| Направление | Что можем сделать |
-|:---|:---|
-| Сайты и приложения | Лендинги, корпоративные сайты, каталоги, веб-интерфейсы и прототипы |
-| Дизайн | UI/UX, логотипы, фирменный стиль, баннеры, инфографика и карточки товаров |
-| Боты и автоматизация | Чат-боты, обработка данных, интеграции, автоматизация повторяющихся процессов |
-| Данные и документы | Таблицы, отчёты, Excel, презентации и PDF |
-| Фото и видео | Рекламные материалы, обработка изображений и motion-дизайн |
+<a name="studio-services"></a>
+
+## Что можем сделать для вас
+
+<sub>Нажмите на нужное направление, чтобы раскрыть подробности.</sub>
+
+<details>
+<summary><strong>Сайты и приложения</strong> — разработка цифровых продуктов</summary>
+
+- Лендинги, корпоративные сайты, каталоги и веб-интерфейсы.
+- Адаптивное оформление, прототипы и интерактивные компоненты.
+- Пример: [Forma Lab](https://proferprogra.github.io/profer-showcase/demos/forma.html).
+
+</details>
+
+<details>
+<summary><strong>Дизайн и визуальная айдентика</strong> — от идеи до готового макета</summary>
+
+- UI/UX, логотипы, фирменный стиль, баннеры, инфографика и карточки товара.
+- Пример: [Brand Atelier](https://proferprogra.github.io/profer-showcase/demos/brand.html).
+
+</details>
+
+<details>
+<summary><strong>Боты и автоматизация</strong> — меньше ручной работы</summary>
+
+- Чат-боты, интеграции, обработка информации и повторяющиеся процессы.
+- Наши работы в этом направлении: Книжный компас и Финансовая аналитика.
+
+</details>
+
+<details>
+<summary><strong>Данные и документы</strong> — информация в понятном формате</summary>
+
+- Excel, таблицы, отчёты, презентации и PDF.
+- Пример: [Pulse Ledger](https://proferprogra.github.io/profer-showcase/demos/pulse.html).
+
+</details>
+
+<details>
+<summary><strong>Фото, видео и графика</strong> — визуальные материалы</summary>
+
+- Обработка изображений, рекламные материалы и motion-дизайн.
+- Пример: [Синий час](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/new-motion-glass.html).
+
+</details>
 
 <a name="selected-works"></a>
 
@@ -92,11 +138,36 @@
 
 ---
 
-<div align="center">
-  <h3>Есть задача? Обсудим.</h3>
-  <p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><strong>Profer Studio — официальный сайт</strong></a></p>
-  <p><a href="https://proferprogra.github.io/profer-showcase/">Интерактивная витрина</a></p>
-</div>
+<a name="start-project"></a>
+
+## Начнём ваш проект
+
+**Расскажите, что хотите получить.** Выберите удобную площадку для обсуждения заказа.
+
+<p align="center">
+  <a href="https://freelancium.ru/u/proferstudio"><strong>Фрилансиум — профиль Profer</strong></a> &nbsp;·&nbsp;
+  <a href="https://contractis.ru/profile/1663?view=performer"><strong>CONTRACTIS — профиль Profer</strong></a> &nbsp;·&nbsp;
+  <a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><strong>Сайт студии</strong></a>
+</p>
+
+<details>
+<summary><strong>Открыть короткий бриф для проекта</strong></summary>
+
+Скопируйте этот шаблон (кнопка копирования справа от блока) и отправьте его в личные сообщения на площадке. Указывать конфиденциальную информацию здесь не нужно.
+
+```text
+1. Что нужно сделать?
+2. Для кого предназначен результат?
+3. Какие материалы уже есть?
+4. Есть ли примеры понравившихся работ?
+5. Какие сроки и ориентировочный бюджет?
+```
+
+[Перейти на Фрилансиум](https://freelancium.ru/u/proferstudio) · [Перейти на CONTRACTIS](https://contractis.ru/profile/1663?view=performer)
+
+</details>
+
+<p align="center"><a href="#selected-works">Вернуться к проектам</a> &nbsp;·&nbsp; <a href="#studio-services">Посмотреть услуги</a></p>
 
 <details>
 <summary>Локальный запуск демо</summary>
