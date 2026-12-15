@@ -1,0 +1,39 @@
+name: Refresh public showcase
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'lab/projects.js'
+      - 'index.html'
+      - 'assets/previews/**'
+      - 'assets/portfolio/**'
+      - 'tools/render_readme.py'
+      - '.github/workflows/public-showcase.yml'
+permissions:
+  contents: write
+concurrency:
+  group: public-showcase-readme
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out public repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Render public catalog and real activity
+        run: python3 tools/render_readme.py
+      - name: Publish only generated README assets
+        run: |
+          git add README.md README.en.md assets/readme/activity-light.svg assets/readme/activity-dark.svg assets/readme/summary-light.svg assets/readme/summary-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh public showcase'
+          git push origin HEAD:main
