@@ -8,10 +8,13 @@ SITE="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"
 REPO="https://github.com/ProferProgra/profer-showcase"
 PROFILE="https://github.com/ProferProgra/ProferProgra"
 RAW="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/"
-GROUPS=[("Каталоги","Catalogs","catalogs"),("Аналитика","Analytics","analytics"),("Дизайн","Design","design"),("Калькуляторы","Calculators","calculators"),("Управление","Management","management"),("Документы","Documents","documents"),("Из портфолио","Portfolio selection","portfolio")]
+GROUPS=[("Сайты","Websites","websites"),("Каталоги","Catalogs","catalogs"),("Аналитика","Analytics","analytics"),("Дизайн","Design","design"),("Калькуляторы","Calculators","calculators"),("Управление","Management","management"),("Документы","Documents","documents"),("Из портфолио","Portfolio selection","portfolio")]
 MOTION={"palette-lab":"palette-motion.gif","traffic-scope":"traffic-motion.gif","task-board":"task-motion.gif"}
-FEATURED=["palette-lab","traffic-scope","forma","task-board","brief","brand"]
+FEATURED=["tide-house","clay-objects","afterlight","palette-lab","traffic-scope","task-board"]
 EN={
+'tide-house':'Boutique retreat website with room choice, price calculator and downloadable stay plan.',
+'clay-objects':'Ceramics storefront with product details, filters, sorting and a persistent cart.',
+'afterlight':'Music and light art festival site with agenda, favorites and demo ticket calculation.',
 'tender-estimator':'Estimate workload, reserve and total project cost.',
 'print-run':'Calculate print quantities, setup fees and discounts.',
 'market-margin':'Explore unit economics with sample data.',
@@ -153,7 +156,7 @@ def render(items,en=False,profile=False,recent=()):
     language='RU' if en else 'EN'
     intro='Digital product design and development. Browse the work, try the demos or start with a project brief.' if en else 'Дизайн и разработка цифровых продуктов. Смотрите работы, пробуйте демо или начните с брифа.'
     count=(f'{n} works · {demo} interactive demos' if en else f'{n} работ · {demo} интерактивных демо') if not profile else ('Public projects and interactive demos' if en else 'Публичные работы и интерактивные демо')
-    lines=[f'<div align="center"><a href="{SITE}">{pic(prefix,"Profer Studio — Design. Engineering. Experience.")}</a></div>','',f'<div align="center"><strong>{intro}</strong><br><br><a href="{SITE}">{site_label}</a> &nbsp;·&nbsp; <a href="{PAGES}">{lab_label}</a> &nbsp;·&nbsp; <a href="{PAGES}#brief">{brief_label}</a> &nbsp;·&nbsp; <a href="{translation}">{language}</a></div>','',summary_strip(prefix),'', '## '+('Explore by category' if en else 'Найти работу по направлению'),nav(items,prefix,en,profile),'','## '+('Try selected projects' if en else 'Работы в движении'),table(featured,prefix,en,True),'',f'[**'+('Browse the complete visual catalog' if en else 'Открыть полный визуальный каталог')+f'**]({REPO+("/blob/main/README.en.md" if en else "") if profile else "#catalog"}) · ['+('Open the interactive gallery' if en else 'Открыть интерактивную витрину')+f']({PAGES}#works)','']
+    lines=[f'<div align="center"><a href="{SITE}">{pic(prefix,"Profer Studio — Design. Engineering. Experience.")}</a></div>','',f'<div align="center"><strong>{intro}</strong><br><br><a href="{SITE}">{site_label}</a> &nbsp;·&nbsp; <a href="{PAGES}">{lab_label}</a> &nbsp;·&nbsp; <a href="{PAGES}#brief">{brief_label}</a> &nbsp;·&nbsp; <a href="{translation}">{language}</a></div>','',summary_strip(prefix),'', '## '+('Explore by category' if en else 'Найти работу по направлению'),nav(items,prefix,en,profile),'','## '+('Featured projects' if en else 'Избранные проекты'),table(featured,prefix,en,True),'',f'[**'+('Browse the complete visual catalog' if en else 'Открыть полный визуальный каталог')+f'**]({REPO+("/blob/main/README.en.md" if en else "") if profile else "#catalog"}) · ['+('Open the interactive gallery' if en else 'Открыть интерактивную витрину')+f']({PAGES}#works)','']
     if profile:
         lines += [f'[{"Recent additions" if en else "Последние добавления"}]({REPO+("/blob/main/README.en.md" if en else "")}#recent)','']
     else:
@@ -217,3 +220,4 @@ def main():
     activity(dates,a.as_of or dt.datetime.now(dt.timezone.utc).date())
     print(f"Rendered {len(items)} unique works in RU and EN; {len(dates)} public commit records")
 if __name__=='__main__': main()
+

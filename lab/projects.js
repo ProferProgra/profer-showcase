@@ -51,5 +51,11 @@ P('pulse','Pulse Ledger','Аналитика','existing','Бюджет, граф
 P('brief','Brief Studio','Документы','existing','Конфигуратор проекта и предварительная оценка.','#edbd80','#40312b',{href:'demos/brief.html'}),
 P('brand','Brand Atelier','Дизайн','existing','Лаборатория айдентики, компонентов и CSS-токенов.','#dbc7ea','#403244',{href:'demos/brand.html'})
 ];
-const PROJECTS=[...ORIGINAL,...DATA];
+const WEBSITES=[
+P('tide-house','Tide House','Сайты','existing','Сайт бутик-отеля: номера, впечатления, расчёт и скачивание плана отдыха.','#c7d2a0','#263b34',{href:'demos/tide-house/index.html'}),
+P('clay-objects','Clay Objects','Сайты','existing','Интернет-магазин керамики: карточки, фильтры, сортировка и сохраняемая корзина.','#172bc4','#f5f2ed',{href:'demos/clay-objects/index.html'}),
+P('afterlight','Afterlight','Сайты','existing','Сайт фестиваля: расписание, избранные события и расчёт демонстрационного билета.','#f1462e','#171716',{href:'demos/afterlight/index.html'})
+];
+const PROJECTS=[...WEBSITES,...ORIGINAL,...DATA];
 if(typeof module!=='undefined')module.exports={PROJECTS,DATA};
+

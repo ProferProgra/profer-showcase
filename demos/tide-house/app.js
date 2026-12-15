@@ -1,0 +1,12 @@
+'use strict';
+const $=id=>document.getElementById(id),fmt=new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0});
+const rooms={cabin:{name:'Coast Cabin',rate:18500,max:4},suite:{name:'Fjord Suite',rate:23500,max:2}};
+const dateValue=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};const today=new Date();today.setHours(0,0,0,0);
+$('arrival').min=dateValue(today);$('arrival').value=dateValue(plus(today,7));$('departure').value=dateValue(plus(today,9));
+function updateMin(){const a=new Date($('arrival').value+'T12:00:00');if(Number.isNaN(+a))return;const min=dateValue(plus(a,1));$('departure').min=min;if($('departure').value<min)$('departure').value=min}
+updateMin();$('arrival').addEventListener('change',updateMin);
+document.querySelectorAll('[data-room]').forEach(b=>b.addEventListener('click',()=>{$('room').value=b.dataset.room;document.querySelector('#booking').scrollIntoView();$('room').focus()}));
+let plan='';
+$('reserve').addEventListener('submit',e=>{e.preventDefault();const a=$('arrival').value,d=$('departure').value,g=Number($('guests').value),r=rooms[$('room').value],n=Math.round((Date.parse(d)-Date.parse(a))/86400000);const status=$('booking-status');if(!a||!d||a<dateValue(today)||!Number.isInteger(n)||n<1){status.textContent='Укажите корректные даты: выезд позже заезда.';return}if(g>r.max){status.textContent='Для '+r.name+' доступно не более '+r.max+' гостей.';return}status.textContent='';const total=fmt.format(n*r.rate);$('summary-copy').textContent=r.name+' — '+g+' гост., '+n+' ноч.';$('summary-detail').replaceChildren();const fields=[['Заезд',a],['Выезд',d],['Число ночей',n],['За ночь',fmt.format(r.rate)],['Итого (условно)',total]];for(const [k,v] of fields){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;$('summary-detail').append(dt,dd)}plan=['TIDE HOUSE — демонстрационный план',r.name+' / '+g+' гост.',...fields.map(([k,v])=>k+': '+v),'Реальное бронирование не создано.'].join('\n');$('summary').showModal()});
+$('close').onclick=()=>$('summary').close();$('download').onclick=()=>{const u=URL.createObjectURL(new Blob([plan],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='tide-house-plan.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
