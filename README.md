@@ -25,6 +25,14 @@
 
 [**Открыть полный визуальный каталог**](#catalog) · [Открыть интерактивную витрину](https://proferprogra.github.io/profer-showcase/#works)
 
+<a name="recent"></a>
+## Последние добавления
+Работы, которые недавно появились в публичном каталоге. Даты берутся из истории репозитория.
+
+- [Сверка — сопоставление реестров](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-sverka.html) — 2026-12-15
+- [СЛОЙ — архитектурная реставрация](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-restore.html) — 2026-12-15
+- [ОБЪЁМ — студия серебра](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-obem.html) — 2026-12-15
+
 <a name="catalog"></a>
 ## Полный визуальный каталог
 Раскройте нужную категорию: каждая обложка и название ведут на конкретную работу.

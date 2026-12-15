@@ -25,6 +25,14 @@
 
 [**Browse the complete visual catalog**](#catalog) · [Open the interactive gallery](https://proferprogra.github.io/profer-showcase/#works)
 
+<a name="recent"></a>
+## Recent additions
+Projects most recently added to the public catalog, based on repository history.
+
+- [Sverka — register comparison](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-sverka.html) — 2026-12-15
+- [SLOY — architectural restoration](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-restore.html) — 2026-12-15
+- [OBYOM — silver studio](https://modern-works-catalog-45.dociledoor16.chatgpt.site/work/v9-obem.html) — 2026-12-15
+
 <a name="catalog"></a>
 ## Complete visual catalog
 Expand a category to see original covers and open any project.
