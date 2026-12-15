@@ -122,7 +122,27 @@ def nav(items,prefix,en,profile):
 def summary_strip(prefix):
     return f'<picture><source media="(prefers-color-scheme: dark)" srcset="{prefix}assets/readme/summary-dark.svg"><img src="{prefix}assets/readme/summary-light.svg" width="100%" alt="Current total projects, interactive demos, and demo categories"></picture>'
 
-def render(items,en=False,profile=False):
+def recent_entries(items):
+    # Identify when each project first appeared in the tracked public source.
+    # This does not use private history, author metadata, or fabricated dates.
+    def git(*args):
+        r=subprocess.run(['git','-C',str(ROOT),*args],text=True,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
+        return r.stdout if r.returncode==0 else ''
+    matches={}
+    current={p['id'] for p in items}
+    for index,line in enumerate(git('log','--reverse','--format=%H%x09%cs','--','lab/projects.js','index.html').splitlines()):
+        sha,day=line.split('\t',1)
+        js=git('show',sha+':lab/projects.js')
+        page=git('show',sha+':index.html')
+        ids=re.findall(r"^P\('([^']+)'",js,re.M)
+        ids+=re.findall(r'<a class="work" href="https://modern-works-catalog-45\.dociledoor16\.chatgpt\.site/work/([^"]+)\.html"',page)
+        for ident in ids:
+            if ident in current and ident not in matches: matches[ident]=(index,day)
+    # If several projects were imported together, don't invent a finer date.
+    sorted_items=sorted((p for p in items if p['id'] in matches),key=lambda p:(matches[p['id']][0],p['id']),reverse=True)
+    return [(p,matches[p['id']][1]) for p in sorted_items[:3]]
+
+def render(items,en=False,profile=False,recent=()):
     prefix=RAW if profile else ''
     n=len(items); demo=sum(p['group']!='Из портфолио' for p in items)
     translation=(PROFILE if profile else REPO)+('/blob/main/README.md' if en else '/blob/main/README.en.md')
@@ -134,8 +154,17 @@ def render(items,en=False,profile=False):
     intro='Digital product design and development. Browse the work, try the demos or start with a project brief.' if en else 'Дизайн и разработка цифровых продуктов. Смотрите работы, пробуйте демо или начните с брифа.'
     count=(f'{n} works · {demo} interactive demos' if en else f'{n} работ · {demo} интерактивных демо') if not profile else ('Public projects and interactive demos' if en else 'Публичные работы и интерактивные демо')
     lines=[f'<div align="center"><a href="{SITE}">{pic(prefix,"Profer Studio — Design. Engineering. Experience.")}</a></div>','',f'<div align="center"><strong>{intro}</strong><br><br><a href="{SITE}">{site_label}</a> &nbsp;·&nbsp; <a href="{PAGES}">{lab_label}</a> &nbsp;·&nbsp; <a href="{PAGES}#brief">{brief_label}</a> &nbsp;·&nbsp; <a href="{translation}">{language}</a></div>','',summary_strip(prefix),'', '## '+('Explore by category' if en else 'Найти работу по направлению'),nav(items,prefix,en,profile),'','## '+('Try selected projects' if en else 'Работы в движении'),table(featured,prefix,en,True),'',f'[**'+('Browse the complete visual catalog' if en else 'Открыть полный визуальный каталог')+f'**]({REPO+("/blob/main/README.en.md" if en else "") if profile else "#catalog"}) · ['+('Open the interactive gallery' if en else 'Открыть интерактивную витрину')+f']({PAGES}#works)','']
+    if profile:
+        lines += [f'[{"Recent additions" if en else "Последние добавления"}]({REPO+("/blob/main/README.en.md" if en else "")}#recent)','']
+    else:
+        lines += ['<a name="recent"></a>','## '+('Recent additions' if en else 'Последние добавления'),('Projects most recently added to the public catalog, based on repository history.' if en else 'Работы, которые недавно появились в публичном каталоге. Даты берутся из истории репозитория.'),'']
+        for p,day in recent:
+            name=NAMES.get(p['id'],p['name']) if en else p['name']
+            lines.append(f'- [{name}]({p["url"]}) — {day}')
+        if not recent: lines += [('Recent additions will appear after the first repository-history refresh.' if en else 'Подборка появится после обновления по истории репозитория.')]
+        lines += ['']
     if not profile:
-        lines+=['<a name="catalog"></a>','## '+('Complete visual catalog' if en else 'Полный визуальный каталог'),('Expand a category to see original covers and open any project.' if en else 'Раскройте нужную категорию: каждая обложка и название ведут на конкретную работу.'),'']
+        lines+=['<a name="catalog"></a>' ,'## '+('Complete visual catalog' if en else 'Полный визуальный каталог'),('Expand a category to see original covers and open any project.' if en else 'Раскройте нужную категорию: каждая обложка и название ведут на конкретную работу.'),'']
         for ru,eng,key in GROUPS:
             arr=[p for p in items if p['group']==ru]
             # Keep featured images at top; the rest expand on demand for fast initial loading.
@@ -176,9 +205,10 @@ def activity(date_lines,today):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--dates',type=Path);p.add_argument('--as-of',type=dt.date.fromisoformat);p.add_argument('--profile-out',type=Path);a=p.parse_args()
     items=projects()
+    recent=recent_entries(items)
     if not any(x['group']=='Из портфолио' for x in items): raise ValueError("Missing external portfolio selection")
     for en,path in [(False,'README.md'),(True,'README.en.md')]:
-        (ROOT/path).write_text(render(items,en))
+        (ROOT/path).write_text(render(items,en,recent=recent))
         if a.profile_out:
             a.profile_out.mkdir(exist_ok=True,parents=True)
             (a.profile_out/path).write_text(render(items,en,True))
