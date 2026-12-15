@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><img src="assets/studio-banner.png" width="100%" alt="Profer Studio — официальный сайт"></a>
+  <a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><img src="assets/profer-banner.svg" width="100%" alt="Profer Studio — официальный сайт"></a>
   <h1>Profer Studio</h1>
   <p><strong>Дизайн. Разработка. Цифровые решения.</strong></p>
   <p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><strong>Официальный сайт студии</strong></a> &nbsp;·&nbsp; <a href="https://proferprogra.github.io/profer-showcase/"><strong>Открыть интерактивную витрину</strong></a> &nbsp;·&nbsp; <a href="https://proferprogra.github.io/profer-showcase/#brief"><strong>Собрать бриф</strong></a></p>
