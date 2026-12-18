@@ -243,7 +243,8 @@
     "Browser tests and quota telemetry not verified. Do not create completion receipt.",
     "Publication pass: seven additional standalone interactive drafts and original SVG covers created. DOM ID and literal reference checks pass. Browser, accessibility and full functional QA pending; no catalog integration or publication. Frontend-design guidance and VibeCore rules read manually; no plugin skill installation. Local browser environment cannot resolve GitHub raw host.",
     "All ten actual HTML blobs syntax-checked; primary JavaScript paths exercised in isolated mock DOM (not a real browser), including downloads where present, filters, calculations, selection, overlap and local reading-list persistence. Base text contrast ratios measured 9.56–15.56:1; full rendered contrast, keyboard and responsive layouts still unverified.",
-    "Catalog integration in staging only: all 48 existing interactive works preserved, 10 new unique entries added (58 demos + 5 external portfolio concepts = 63 total); generator accepts only project-local custom SVG covers, gallery supports custom preview. Featured list updated in generator. README/profile publication still pending."
+    "Catalog integration in staging only: all 48 existing interactive works preserved, 10 new unique entries added (58 demos + 5 external portfolio concepts = 63 total); generator accepts only project-local custom SVG covers, gallery supports custom preview. Featured list updated in generator. README/profile publication still pending.",
+    "RU/EN README and summary SVGs updated in staging; verified exactly 63 catalog cards per language, all original 53 cells retained, ten new unique preview paths. Readme content updated by deterministic transformation matching generator format; actual Python generator execution not yet verified. Release withheld pending real-browser/mobile/keyboard/rendered QA. No Telegram notification or main/profile mutation."
   ],
   "artifacts": [
     {
@@ -363,6 +364,10 @@
       "morrow-exhibit-kit",
       "driftwood-audio-shop"
     ],
-    "source_check": "pass"
+    "source_check": "pass",
+    "readme_ru_entries": 63,
+    "readme_en_entries": 63,
+    "summary_total": 63,
+    "profile": "not_changed_until_verified_release"
   }
 }
