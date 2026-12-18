@@ -1,0 +1,175 @@
+{
+  "id": "profer-portfolio-2026-12-18",
+  "date": "2026-12-18",
+  "status": "incomplete_not_publishable",
+  "target": 10,
+  "base_sha": "7092e68d40b45c5da7e0cd29cb6a3b639b570891",
+  "prepared_drafts": 3,
+  "verified_for_release": 0,
+  "published": 0,
+  "projects": [
+    {
+      "slug": "lumen-orbit-observatory",
+      "name": "Lumen Orbit",
+      "category": "Сайты",
+      "description": "Сайт вымышленной обсерватории: расписание сеансов, фильтр по тематике и локальный план посещения.",
+      "description_en": "Fictional observatory website with session filters and an offline visit plan.",
+      "path": "demos/lumen-orbit-observatory/index.html",
+      "preview": "demos/lumen-orbit-observatory/cover.svg",
+      "status": "draft_static_checks_only",
+      "design_signature": "Orbital diagram and session timetable",
+      "tests": {
+        "static_anchors_unique_ids_viewport_cover_and_return": "pass",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      }
+    },
+    {
+      "slug": "serein-paper-press",
+      "name": "Serein Press",
+      "category": "Сайты",
+      "description": "Сайт независимого издательства: коллекция книг, редакционные аннотации и локальный список чтения.",
+      "description_en": "Independent fictional press with curated titles, editorial notes and a local reading list.",
+      "path": "demos/serein-paper-press/index.html",
+      "preview": "demos/serein-paper-press/cover.svg",
+      "status": "draft_static_checks_only",
+      "design_signature": "Letterpress-inspired book jackets and editorial shelf",
+      "tests": {
+        "static_anchors_unique_ids_viewport_cover_and_return": "pass",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      }
+    },
+    {
+      "slug": "switchyard-cycle-workshop",
+      "name": "Switchyard",
+      "category": "Сайты",
+      "description": "Сайт вымышленной веломастерской с выбором сервисного пакета, расчётом работ и экспортом памятки.",
+      "description_en": "Fictional cycle workshop with service packages, an estimate and exportable checklist.",
+      "path": "demos/switchyard-cycle-workshop/index.html",
+      "preview": "demos/switchyard-cycle-workshop/cover.svg",
+      "status": "draft_static_checks_only",
+      "design_signature": "Technical bicycle schematic and workshop ticket",
+      "tests": {
+        "static_anchors_unique_ids_viewport_cover_and_return": "pass",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      }
+    },
+    {
+      "slug": "driftwood-audio-shop",
+      "name": "Driftwood Audio",
+      "category": "Каталоги",
+      "description": "Аудиоаксессуары: сравнение характеристик и корзина",
+      "status": "planned_not_created",
+      "path": "demos/driftwood-audio-shop/index.html",
+      "preview": "demos/driftwood-audio-shop/cover.svg",
+      "tests": {}
+    },
+    {
+      "slug": "rainline-water-dashboard",
+      "name": "Rainline",
+      "category": "Аналитика",
+      "description": "Дашборд расхода воды с периодами и экспортом",
+      "status": "planned_not_created",
+      "path": "demos/rainline-water-dashboard/index.html",
+      "preview": "demos/rainline-water-dashboard/cover.svg",
+      "tests": {}
+    },
+    {
+      "slug": "kiln-color-proof",
+      "name": "Kiln Proof",
+      "category": "Дизайн",
+      "description": "Интерактивные образцы керамических глазурей",
+      "status": "planned_not_created",
+      "path": "demos/kiln-color-proof/index.html",
+      "preview": "demos/kiln-color-proof/cover.svg",
+      "tests": {}
+    },
+    {
+      "slug": "relay-shift-planner",
+      "name": "Relay",
+      "category": "Управление",
+      "description": "Планировщик смен с проверкой пересечений",
+      "status": "planned_not_created",
+      "path": "demos/relay-shift-planner/index.html",
+      "preview": "demos/relay-shift-planner/cover.svg",
+      "tests": {}
+    },
+    {
+      "slug": "paper-trail-costs",
+      "name": "Paper Trail",
+      "category": "Документы",
+      "description": "Печатная ведомость расходов с итогами",
+      "status": "planned_not_created",
+      "path": "demos/paper-trail-costs/index.html",
+      "preview": "demos/paper-trail-costs/cover.svg",
+      "tests": {}
+    },
+    {
+      "slug": "sunward-array-estimate",
+      "name": "Sunward",
+      "category": "Калькуляторы",
+      "description": "Оценка условной солнечной генерации",
+      "status": "planned_not_created",
+      "path": "demos/sunward-array-estimate/index.html",
+      "preview": "demos/sunward-array-estimate/cover.svg",
+      "tests": {}
+    },
+    {
+      "slug": "morrow-exhibit-kit",
+      "name": "Morrow Exhibit",
+      "category": "Дизайн",
+      "description": "Айдентика выставки и адаптивные носители",
+      "status": "planned_not_created",
+      "path": "demos/morrow-exhibit-kit/index.html",
+      "preview": "demos/morrow-exhibit-kit/cover.svg",
+      "tests": {}
+    }
+  ],
+  "notes": [
+    "Three self-directed drafts only. No catalog integration or release until all ten pass quality review.",
+    "Installed skills list empty; VibeCore instructions and upstream frontend-design read manually; no external code installed.",
+    "For integration: preserve existing P entries and add new existing entries; adapt render_readme.py to accept original SVG previews or produce WebP; regenerate RU/EN and summary; confirm gallery handles SVG; publish only after all ten pass.",
+    "Browser tests and quota telemetry not verified. Do not create completion receipt."
+  ],
+  "artifacts": [
+    {
+      "path": "demos/lumen-orbit-observatory/index.html",
+      "blob_sha": "a301da0d9b69064d1fa624c640dcea2b73b2db2b",
+      "commit_sha": "370ba639ca055370dd417bf3969aa81ec64b2679"
+    },
+    {
+      "path": "demos/lumen-orbit-observatory/cover.svg",
+      "blob_sha": "a200ead5b7da22eb01c6cd25db2709fe9ef1d7c4",
+      "commit_sha": "b1e11ba4328507f32ee62a248d24850a3ae91b59"
+    },
+    {
+      "path": "demos/serein-paper-press/index.html",
+      "blob_sha": "d22f6ba6666683e64e50fb9c6e2edfa0b2082c3c",
+      "commit_sha": "23f2283d096ae90cd58df79903bac8785101d943"
+    },
+    {
+      "path": "demos/serein-paper-press/cover.svg",
+      "blob_sha": "1b38cec61e939342033a1b6522e5d7c0e8d738fe",
+      "commit_sha": "202e248f536d2378d7da72de65a9b4b0327b4301"
+    },
+    {
+      "path": "demos/switchyard-cycle-workshop/index.html",
+      "blob_sha": "7f2b99daa9cce956f91f89abc6d15e0cd7cabf94",
+      "commit_sha": "b8695b074c37006c84d7fca69495be75f0b013d2"
+    },
+    {
+      "path": "demos/switchyard-cycle-workshop/cover.svg",
+      "blob_sha": "8ba26aa198b893bd02c2206a5f3dd62d7e00785d",
+      "commit_sha": "23c0f959b063500cf7973c6ee7ee637cc936c600"
+    }
+  ],
+  "draft_head_sha": "23c0f959b063500cf7973c6ee7ee637cc936c600"
+}
