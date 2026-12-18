@@ -4,7 +4,7 @@
   "status": "incomplete_not_publishable",
   "target": 10,
   "base_sha": "7092e68d40b45c5da7e0cd29cb6a3b639b570891",
-  "prepared_drafts": 3,
+  "prepared_drafts": 10,
   "verified_for_release": 0,
   "published": 0,
   "projects": [
@@ -67,77 +67,141 @@
       "name": "Driftwood Audio",
       "category": "Каталоги",
       "description": "Аудиоаксессуары: сравнение характеристик и корзина",
-      "status": "planned_not_created",
+      "status": "draft_static_checks_only",
       "path": "demos/driftwood-audio-shop/index.html",
       "preview": "demos/driftwood-audio-shop/cover.svg",
-      "tests": {}
+      "tests": {
+        "static_unique_ids_literal_dom_references": "pass",
+        "viewport_and_return_link": "present",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      },
+      "description_en": "Audio accessory catalog with comparison, quantity controls and export.",
+      "design_signature": "Industrial audio product diagrams and comparison table"
     },
     {
       "slug": "rainline-water-dashboard",
       "name": "Rainline",
       "category": "Аналитика",
       "description": "Дашборд расхода воды с периодами и экспортом",
-      "status": "planned_not_created",
+      "status": "draft_static_checks_only",
       "path": "demos/rainline-water-dashboard/index.html",
       "preview": "demos/rainline-water-dashboard/cover.svg",
-      "tests": {}
+      "tests": {
+        "static_unique_ids_literal_dom_references": "pass",
+        "viewport_and_return_link": "present",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      },
+      "description_en": "Water use dashboard with weekly comparison and CSV export.",
+      "design_signature": "Hydrology chart and meter breakdown"
     },
     {
       "slug": "kiln-color-proof",
       "name": "Kiln Proof",
       "category": "Дизайн",
       "description": "Интерактивные образцы керамических глазурей",
-      "status": "planned_not_created",
+      "status": "draft_static_checks_only",
       "path": "demos/kiln-color-proof/index.html",
       "preview": "demos/kiln-color-proof/cover.svg",
-      "tests": {}
+      "tests": {
+        "static_unique_ids_literal_dom_references": "pass",
+        "viewport_and_return_link": "present",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      },
+      "description_en": "Ceramic glaze swatches, lighting changes and SVG sample export.",
+      "design_signature": "Glaze specimens with simulated light"
     },
     {
       "slug": "relay-shift-planner",
       "name": "Relay",
       "category": "Управление",
       "description": "Планировщик смен с проверкой пересечений",
-      "status": "planned_not_created",
+      "status": "draft_static_checks_only",
       "path": "demos/relay-shift-planner/index.html",
       "preview": "demos/relay-shift-planner/cover.svg",
-      "tests": {}
+      "tests": {
+        "static_unique_ids_literal_dom_references": "pass",
+        "viewport_and_return_link": "present",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      },
+      "description_en": "Shift planning with overlap validation and export.",
+      "design_signature": "Transit-style weekly timetable"
     },
     {
       "slug": "paper-trail-costs",
       "name": "Paper Trail",
       "category": "Документы",
       "description": "Печатная ведомость расходов с итогами",
-      "status": "planned_not_created",
+      "status": "draft_static_checks_only",
       "path": "demos/paper-trail-costs/index.html",
       "preview": "demos/paper-trail-costs/cover.svg",
-      "tests": {}
+      "tests": {
+        "static_unique_ids_literal_dom_references": "pass",
+        "viewport_and_return_link": "present",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      },
+      "description_en": "Expense statement with editable lines, totals, print and CSV.",
+      "design_signature": "Ivory ruled accounting ledger"
     },
     {
       "slug": "sunward-array-estimate",
       "name": "Sunward",
       "category": "Калькуляторы",
       "description": "Оценка условной солнечной генерации",
-      "status": "planned_not_created",
+      "status": "draft_static_checks_only",
       "path": "demos/sunward-array-estimate/index.html",
       "preview": "demos/sunward-array-estimate/cover.svg",
-      "tests": {}
+      "tests": {
+        "static_unique_ids_literal_dom_references": "pass",
+        "viewport_and_return_link": "present",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      },
+      "description_en": "Educational solar energy estimator with monthly breakdown and CSV.",
+      "design_signature": "Solar module grid and season profile"
     },
     {
       "slug": "morrow-exhibit-kit",
       "name": "Morrow Exhibit",
       "category": "Дизайн",
       "description": "Айдентика выставки и адаптивные носители",
-      "status": "planned_not_created",
+      "status": "draft_static_checks_only",
       "path": "demos/morrow-exhibit-kit/index.html",
       "preview": "demos/morrow-exhibit-kit/cover.svg",
-      "tests": {}
+      "tests": {
+        "static_unique_ids_literal_dom_references": "pass",
+        "viewport_and_return_link": "present",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "contrast": "not_run",
+        "interaction": "not_run"
+      },
+      "description_en": "Exhibition identity concept with three formats, three palettes and SVG export.",
+      "design_signature": "Modular exhibit identity and abstract geometry"
     }
   ],
   "notes": [
     "Three self-directed drafts only. No catalog integration or release until all ten pass quality review.",
     "Installed skills list empty; VibeCore instructions and upstream frontend-design read manually; no external code installed.",
     "For integration: preserve existing P entries and add new existing entries; adapt render_readme.py to accept original SVG previews or produce WebP; regenerate RU/EN and summary; confirm gallery handles SVG; publish only after all ten pass.",
-    "Browser tests and quota telemetry not verified. Do not create completion receipt."
+    "Browser tests and quota telemetry not verified. Do not create completion receipt.",
+    "Publication pass: seven additional standalone interactive drafts and original SVG covers created. DOM ID and literal reference checks pass. Browser, accessibility and full functional QA pending; no catalog integration or publication. Frontend-design guidance and VibeCore rules read manually; no plugin skill installation. Local browser environment cannot resolve GitHub raw host."
   ],
   "artifacts": [
     {
