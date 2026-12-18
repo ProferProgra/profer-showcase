@@ -16,14 +16,18 @@
       "description_en": "Fictional observatory website with session filters and an offline visit plan.",
       "path": "demos/lumen-orbit-observatory/index.html",
       "preview": "demos/lumen-orbit-observatory/cover.svg",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "design_signature": "Orbital diagram and session timetable",
       "tests": {
         "static_anchors_unique_ids_viewport_cover_and_return": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 15.56,
+        "full_rendered_contrast": "not_run"
       }
     },
     {
@@ -34,14 +38,18 @@
       "description_en": "Independent fictional press with curated titles, editorial notes and a local reading list.",
       "path": "demos/serein-paper-press/index.html",
       "preview": "demos/serein-paper-press/cover.svg",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "design_signature": "Letterpress-inspired book jackets and editorial shelf",
       "tests": {
         "static_anchors_unique_ids_viewport_cover_and_return": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 12.59,
+        "full_rendered_contrast": "not_run"
       }
     },
     {
@@ -52,14 +60,18 @@
       "description_en": "Fictional cycle workshop with service packages, an estimate and exportable checklist.",
       "path": "demos/switchyard-cycle-workshop/index.html",
       "preview": "demos/switchyard-cycle-workshop/cover.svg",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "design_signature": "Technical bicycle schematic and workshop ticket",
       "tests": {
         "static_anchors_unique_ids_viewport_cover_and_return": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 10.97,
+        "full_rendered_contrast": "not_run"
       }
     },
     {
@@ -67,7 +79,7 @@
       "name": "Driftwood Audio",
       "category": "Каталоги",
       "description": "Аудиоаксессуары: сравнение характеристик и корзина",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "path": "demos/driftwood-audio-shop/index.html",
       "preview": "demos/driftwood-audio-shop/cover.svg",
       "tests": {
@@ -76,7 +88,11 @@
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 11.73,
+        "full_rendered_contrast": "not_run"
       },
       "description_en": "Audio accessory catalog with comparison, quantity controls and export.",
       "design_signature": "Industrial audio product diagrams and comparison table"
@@ -86,7 +102,7 @@
       "name": "Rainline",
       "category": "Аналитика",
       "description": "Дашборд расхода воды с периодами и экспортом",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "path": "demos/rainline-water-dashboard/index.html",
       "preview": "demos/rainline-water-dashboard/cover.svg",
       "tests": {
@@ -95,7 +111,11 @@
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 10.22,
+        "full_rendered_contrast": "not_run"
       },
       "description_en": "Water use dashboard with weekly comparison and CSV export.",
       "design_signature": "Hydrology chart and meter breakdown"
@@ -105,7 +125,7 @@
       "name": "Kiln Proof",
       "category": "Дизайн",
       "description": "Интерактивные образцы керамических глазурей",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "path": "demos/kiln-color-proof/index.html",
       "preview": "demos/kiln-color-proof/cover.svg",
       "tests": {
@@ -114,7 +134,11 @@
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 9.73,
+        "full_rendered_contrast": "not_run"
       },
       "description_en": "Ceramic glaze swatches, lighting changes and SVG sample export.",
       "design_signature": "Glaze specimens with simulated light"
@@ -124,7 +148,7 @@
       "name": "Relay",
       "category": "Управление",
       "description": "Планировщик смен с проверкой пересечений",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "path": "demos/relay-shift-planner/index.html",
       "preview": "demos/relay-shift-planner/cover.svg",
       "tests": {
@@ -133,7 +157,11 @@
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 9.79,
+        "full_rendered_contrast": "not_run"
       },
       "description_en": "Shift planning with overlap validation and export.",
       "design_signature": "Transit-style weekly timetable"
@@ -143,7 +171,7 @@
       "name": "Paper Trail",
       "category": "Документы",
       "description": "Печатная ведомость расходов с итогами",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "path": "demos/paper-trail-costs/index.html",
       "preview": "demos/paper-trail-costs/cover.svg",
       "tests": {
@@ -152,7 +180,11 @@
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 10.81,
+        "full_rendered_contrast": "not_run"
       },
       "description_en": "Expense statement with editable lines, totals, print and CSV.",
       "design_signature": "Ivory ruled accounting ledger"
@@ -162,7 +194,7 @@
       "name": "Sunward",
       "category": "Калькуляторы",
       "description": "Оценка условной солнечной генерации",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "path": "demos/sunward-array-estimate/index.html",
       "preview": "demos/sunward-array-estimate/cover.svg",
       "tests": {
@@ -171,7 +203,11 @@
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 9.56,
+        "full_rendered_contrast": "not_run"
       },
       "description_en": "Educational solar energy estimator with monthly breakdown and CSV.",
       "design_signature": "Solar module grid and season profile"
@@ -181,7 +217,7 @@
       "name": "Morrow Exhibit",
       "category": "Дизайн",
       "description": "Айдентика выставки и адаптивные носители",
-      "status": "draft_static_checks_only",
+      "status": "logic_checked_browser_pending",
       "path": "demos/morrow-exhibit-kit/index.html",
       "preview": "demos/morrow-exhibit-kit/cover.svg",
       "tests": {
@@ -190,7 +226,11 @@
         "browser": "not_run",
         "keyboard": "not_run",
         "contrast": "not_run",
-        "interaction": "not_run"
+        "interaction": "not_run",
+        "javascript_syntax": "pass",
+        "functional_logic_with_mock_dom": "pass",
+        "base_text_contrast_ratio": 10.38,
+        "full_rendered_contrast": "not_run"
       },
       "description_en": "Exhibition identity concept with three formats, three palettes and SVG export.",
       "design_signature": "Modular exhibit identity and abstract geometry"
@@ -201,7 +241,9 @@
     "Installed skills list empty; VibeCore instructions and upstream frontend-design read manually; no external code installed.",
     "For integration: preserve existing P entries and add new existing entries; adapt render_readme.py to accept original SVG previews or produce WebP; regenerate RU/EN and summary; confirm gallery handles SVG; publish only after all ten pass.",
     "Browser tests and quota telemetry not verified. Do not create completion receipt.",
-    "Publication pass: seven additional standalone interactive drafts and original SVG covers created. DOM ID and literal reference checks pass. Browser, accessibility and full functional QA pending; no catalog integration or publication. Frontend-design guidance and VibeCore rules read manually; no plugin skill installation. Local browser environment cannot resolve GitHub raw host."
+    "Publication pass: seven additional standalone interactive drafts and original SVG covers created. DOM ID and literal reference checks pass. Browser, accessibility and full functional QA pending; no catalog integration or publication. Frontend-design guidance and VibeCore rules read manually; no plugin skill installation. Local browser environment cannot resolve GitHub raw host.",
+    "All ten actual HTML blobs syntax-checked; primary JavaScript paths exercised in isolated mock DOM (not a real browser), including downloads where present, filters, calculations, selection, overlap and local reading-list persistence. Base text contrast ratios measured 9.56–15.56:1; full rendered contrast, keyboard and responsive layouts still unverified.",
+    "Catalog integration in staging only: all 48 existing interactive works preserved, 10 new unique entries added (58 demos + 5 external portfolio concepts = 63 total); generator accepts only project-local custom SVG covers, gallery supports custom preview. Featured list updated in generator. README/profile publication still pending."
   ],
   "artifacts": [
     {
@@ -233,7 +275,94 @@
       "path": "demos/switchyard-cycle-workshop/cover.svg",
       "blob_sha": "8ba26aa198b893bd02c2206a5f3dd62d7e00785d",
       "commit_sha": "23c0f959b063500cf7973c6ee7ee637cc936c600"
+    },
+    {
+      "path": "demos/driftwood-audio-shop/index.html",
+      "blob_sha": "ce18a54cfaf09467712a2302db8470c92d87cbe8",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/driftwood-audio-shop/cover.svg",
+      "blob_sha": "4b18f08a28d7f936f31755d820d4d3b06bc209ab",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/rainline-water-dashboard/index.html",
+      "blob_sha": "ec270030202dfe2b160e9e6a3c999bceeef35f6c",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/rainline-water-dashboard/cover.svg",
+      "blob_sha": "29ccb18b293c47531781eee8a6e8e04a35d7138f",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/kiln-color-proof/index.html",
+      "blob_sha": "5fd8842132388d6be69b335d001423a64503e3ce",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/kiln-color-proof/cover.svg",
+      "blob_sha": "7dc572f49f0067e9f5945a6cccacf9a6f0f7d940",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/relay-shift-planner/index.html",
+      "blob_sha": "56750ed7eccb73fd22cc56f04b3de997e43e1506",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/relay-shift-planner/cover.svg",
+      "blob_sha": "1c93608ccc6b49c50ede7a8d1bd80525ce6fb77c",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/paper-trail-costs/index.html",
+      "blob_sha": "fed7e21d561fc64afa19b51caaa6b6960419ebc9",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/paper-trail-costs/cover.svg",
+      "blob_sha": "d78cdd5cfb6e585edb531bdc15ea38791fdafe7f",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/sunward-array-estimate/index.html",
+      "blob_sha": "c77b919e8fae00199124d5f4dc476f86aa790c32",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/sunward-array-estimate/cover.svg",
+      "blob_sha": "d0f47019fc8f1b98e035e896aa88abf091281648",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/morrow-exhibit-kit/index.html",
+      "blob_sha": "6d05431e83cd793b8cbb6d62f43ac8dfbbe1264e",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
+    },
+    {
+      "path": "demos/morrow-exhibit-kit/cover.svg",
+      "blob_sha": "0ff4d3eb8d79b9bbabda0b6d1c83239f2819849c",
+      "commit_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9"
     }
   ],
-  "draft_head_sha": "23c0f959b063500cf7973c6ee7ee637cc936c600"
+  "draft_head_sha": "f22e3b2a35f27797a9c56f194f91e9d950d81bf9",
+  "catalog": {
+    "staging_interactive": 58,
+    "staging_external": 5,
+    "staging_total": 63,
+    "staging_categories": 7,
+    "previous_interactive": 48,
+    "previous_total": 53,
+    "feature_ids": [
+      "lumen-orbit-observatory",
+      "serein-paper-press",
+      "switchyard-cycle-workshop",
+      "rainline-water-dashboard",
+      "morrow-exhibit-kit",
+      "driftwood-audio-shop"
+    ],
+    "source_check": "pass"
+  }
 }

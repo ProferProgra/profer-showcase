@@ -56,6 +56,18 @@ P('tide-house','Tide House','Сайты','existing','Сайт бутик-оте�
 P('clay-objects','Clay Objects','Сайты','existing','Интернет-магазин керамики: карточки, фильтры, сортировка и сохраняемая корзина.','#172bc4','#f5f2ed',{href:'demos/clay-objects/index.html'}),
 P('afterlight','Afterlight','Сайты','existing','Сайт фестиваля: расписание, избранные события и расчёт демонстрационного билета.','#f1462e','#171716',{href:'demos/afterlight/index.html'})
 ];
-const PROJECTS=[...WEBSITES,...ORIGINAL,...DATA];
+const DAILY_2026_12_18=[
+P('lumen-orbit-observatory','Lumen Orbit','Сайты','existing','Сайт вымышленной обсерватории: расписание сеансов, фильтр по тематике и локальный план посещения.','#bbc5c7','#263b34',{href:'demos/lumen-orbit-observatory/index.html',preview:'demos/lumen-orbit-observatory/cover.svg'}),
+P('serein-paper-press','Serein Press','Сайты','existing','Сайт независимого издательства: коллекция книг, редакционные аннотации и локальный список чтения.','#bbc5c7','#263b34',{href:'demos/serein-paper-press/index.html',preview:'demos/serein-paper-press/cover.svg'}),
+P('switchyard-cycle-workshop','Switchyard','Сайты','existing','Сайт вымышленной веломастерской с выбором сервисного пакета, расчётом работ и экспортом памятки.','#bbc5c7','#263b34',{href:'demos/switchyard-cycle-workshop/index.html',preview:'demos/switchyard-cycle-workshop/cover.svg'}),
+P('driftwood-audio-shop','Driftwood Audio','Каталоги','existing','Аудиоаксессуары: сравнение характеристик и корзина','#bbc5c7','#263b34',{href:'demos/driftwood-audio-shop/index.html',preview:'demos/driftwood-audio-shop/cover.svg'}),
+P('rainline-water-dashboard','Rainline','Аналитика','existing','Дашборд расхода воды с периодами и экспортом','#bbc5c7','#263b34',{href:'demos/rainline-water-dashboard/index.html',preview:'demos/rainline-water-dashboard/cover.svg'}),
+P('kiln-color-proof','Kiln Proof','Дизайн','existing','Интерактивные образцы керамических глазурей','#bbc5c7','#263b34',{href:'demos/kiln-color-proof/index.html',preview:'demos/kiln-color-proof/cover.svg'}),
+P('relay-shift-planner','Relay','Управление','existing','Планировщик смен с проверкой пересечений','#bbc5c7','#263b34',{href:'demos/relay-shift-planner/index.html',preview:'demos/relay-shift-planner/cover.svg'}),
+P('paper-trail-costs','Paper Trail','Документы','existing','Печатная ведомость расходов с итогами','#bbc5c7','#263b34',{href:'demos/paper-trail-costs/index.html',preview:'demos/paper-trail-costs/cover.svg'}),
+P('sunward-array-estimate','Sunward','Калькуляторы','existing','Оценка условной солнечной генерации','#bbc5c7','#263b34',{href:'demos/sunward-array-estimate/index.html',preview:'demos/sunward-array-estimate/cover.svg'}),
+P('morrow-exhibit-kit','Morrow Exhibit','Дизайн','existing','Айдентика выставки и адаптивные носители','#bbc5c7','#263b34',{href:'demos/morrow-exhibit-kit/index.html',preview:'demos/morrow-exhibit-kit/cover.svg'})
+];
+const PROJECTS=[...DAILY_2026_12_18,...WEBSITES,...ORIGINAL,...DATA];
 if(typeof module!=='undefined')module.exports={PROJECTS,DATA};
 

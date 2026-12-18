@@ -10,8 +10,18 @@ PROFILE="https://github.com/ProferProgra/ProferProgra"
 RAW="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/"
 GROUPS=[("Сайты","Websites","websites"),("Каталоги","Catalogs","catalogs"),("Аналитика","Analytics","analytics"),("Дизайн","Design","design"),("Калькуляторы","Calculators","calculators"),("Управление","Management","management"),("Документы","Documents","documents"),("Из портфолио","Portfolio selection","portfolio")]
 MOTION={"palette-lab":"palette-motion.gif","traffic-scope":"traffic-motion.gif","task-board":"task-motion.gif"}
-FEATURED=["tide-house","clay-objects","afterlight","palette-lab","traffic-scope","task-board"]
+FEATURED=["lumen-orbit-observatory","serein-paper-press","switchyard-cycle-workshop","rainline-water-dashboard","morrow-exhibit-kit","driftwood-audio-shop"]
 EN={
+'lumen-orbit-observatory':'Fictional observatory website with session filters and an offline visit plan.',
+'serein-paper-press':'Independent fictional press with curated titles, editorial notes and a local reading list.',
+'switchyard-cycle-workshop':'Fictional cycle workshop with service packages, an estimate and exportable checklist.',
+'driftwood-audio-shop':'Audio accessory catalog with comparison, quantity controls and export.',
+'rainline-water-dashboard':'Water use dashboard with weekly comparison and CSV export.',
+'kiln-color-proof':'Ceramic glaze swatches, lighting changes and SVG sample export.',
+'relay-shift-planner':'Shift planning with overlap validation and export.',
+'paper-trail-costs':'Expense statement with editable lines, totals, print and CSV.',
+'sunward-array-estimate':'Educational solar energy estimator with monthly breakdown and CSV.',
+'morrow-exhibit-kit':'Exhibition identity concept with three formats, three palettes and SVG export.',
 'tide-house':'Boutique retreat website with room choice, price calculator and downloadable stay plan.',
 'clay-objects':'Ceramics storefront with product details, filters, sorting and a persistent cart.',
 'afterlight':'Music and light art festival site with agenda, favorites and demo ticket calculation.',
@@ -75,7 +85,9 @@ def projects():
         ident,name,group,kind,desc=m.groups()
         href=re.search(r"href:'([^']+)'",m.group(0))
         route=href.group(1) if href else f"lab.html?project={ident}"
-        static=f"assets/previews/{ident}.webp"
+        preview=re.search(r"preview:'([^']+)'",m.group(0))
+        static=preview.group(1) if preview else f"assets/previews/{ident}.webp"
+        if preview and static!=f"demos/{ident}/cover.svg": raise ValueError(f"Unexpected custom cover: {ident}")
         if group not in [g[0] for g in GROUPS] or not (ROOT/static).is_file(): raise ValueError(f"Unrecognized or missing cover: {ident}")
         if href and not (ROOT/route).is_file(): raise ValueError(f"Missing demo: {route}")
         items.append(dict(id=ident,name=name,group=group,desc=desc,url=PAGES+route,cover=static,motion=f"assets/previews/{MOTION[ident]}" if ident in MOTION else None))
@@ -143,7 +155,7 @@ def recent_entries(items):
             if ident in current and ident not in matches: matches[ident]=(index,day)
     # If several projects were imported together, don't invent a finer date.
     sorted_items=sorted((p for p in items if p['id'] in matches),key=lambda p:(matches[p['id']][0],p['id']),reverse=True)
-    return [(p,matches[p['id']][1]) for p in sorted_items[:3]]
+    return [(p,matches[p['id']][1]) for p in sorted_items[:10]]
 
 def render(items,en=False,profile=False,recent=()):
     prefix=RAW if profile else ''
