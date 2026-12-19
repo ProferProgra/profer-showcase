@@ -1,0 +1,252 @@
+{
+  "id": "profer-portfolio-2026-12-19",
+  "date": "2026-12-19",
+  "status": "drafts_browser_and_catalog_pending",
+  "base_sha": "cef977999386b7d106137355ab0a3b516347fb2a",
+  "target": 10,
+  "prepared_drafts": 10,
+  "verified_for_release": 0,
+  "published": 0,
+  "projects": [
+    {
+      "slug": "reed-loom-studio",
+      "name": "Reed Loom",
+      "category": "Сайты",
+      "description": "Сайт мастерской ручного ткачества: каталог техник, расписание и план занятия",
+      "description_en": "Handweaving studio with technique guide, workshop schedule and offline plan",
+      "design_signature": "woven textile, forest green and editorial specimen",
+      "path": "demos/reed-loom-studio/index.html",
+      "preview": "demos/reed-loom-studio/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "reed-loom-studio",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": true,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "strata-walks",
+      "name": "Strata Walks",
+      "category": "Сайты",
+      "description": "Сайт вымышленного геологического центра с выбором учебного маршрута и памяткой",
+      "description_en": "Geology education center with route selector and field guide",
+      "design_signature": "geological strata, landscape contour and route cards",
+      "path": "demos/strata-walks/index.html",
+      "preview": "demos/strata-walks/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "strata-walks",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": true,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "tamarind-table",
+      "name": "Tamarind Table",
+      "category": "Сайты",
+      "description": "Сайт вымышленной кухни с сезонным меню, фильтром и сохранением подборки",
+      "description_en": "Fictional seasonal kitchen with dietary filters and offline menu shortlist",
+      "design_signature": "lavender menu folio, abstract citrus illustration",
+      "path": "demos/tamarind-table/index.html",
+      "preview": "demos/tamarind-table/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "tamarind-table",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": true,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "spindle-stationery",
+      "name": "Spindle Stationery",
+      "category": "Каталоги",
+      "description": "Концепт магазина механических карандашей: фильтры толщины и сравнение характеристик",
+      "description_en": "Mechanical pencil store concept with lead-size filters and comparison",
+      "design_signature": "technical pencil elevations and blue product dossier",
+      "path": "demos/spindle-stationery/index.html",
+      "preview": "demos/spindle-stationery/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "spindle-stationery",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": true,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "packet-pulse",
+      "name": "Packet Pulse",
+      "category": "Аналитика",
+      "description": "Дашборд условной задержки сети с перцентилями, фильтром и CSV",
+      "description_en": "Network latency dashboard with percentile analysis and CSV",
+      "design_signature": "waveform technical instrument with segmented chart",
+      "path": "demos/packet-pulse/index.html",
+      "preview": "demos/packet-pulse/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "packet-pulse",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": false,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "quiet-volume",
+      "name": "Quiet Volume",
+      "category": "Калькуляторы",
+      "description": "Учебный калькулятор времени реверберации по формуле Сэбина",
+      "description_en": "Educational Sabine reverberation estimator with surface absorption breakdown",
+      "design_signature": "architectural room axonometry and acoustic waves",
+      "path": "demos/quiet-volume/index.html",
+      "preview": "demos/quiet-volume/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "quiet-volume",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": true,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "field-check-notebook",
+      "name": "Field Check",
+      "category": "Управление",
+      "description": "Локальный журнал учебных наблюдений с фильтром, редактированием и экспортом",
+      "description_en": "Offline observation notebook with filters, editing and export",
+      "design_signature": "field notebook with leaves and observation marks",
+      "path": "demos/field-check-notebook/index.html",
+      "preview": "demos/field-check-notebook/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "field-check-notebook",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": false,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "fold-form-pack",
+      "name": "Fold Form",
+      "category": "Дизайн",
+      "description": "Интерактивный конструктор выкройки прямоугольной коробки с SVG-экспортом",
+      "description_en": "Rectangular carton dieline designer with editable dimensions and SVG export",
+      "design_signature": "folded carton net, engineering teal and white",
+      "path": "demos/fold-form-pack/index.html",
+      "preview": "demos/fold-form-pack/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "fold-form-pack",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": false,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "edition-specimen",
+      "name": "Edition Specimen",
+      "category": "Документы",
+      "description": "Генератор печатного паспорта музейного экспоната с локальным заполнением и печатью",
+      "description_en": "Printable specimen record with editable metadata and print layout",
+      "design_signature": "archive specimen label with engraved silhouette",
+      "path": "demos/edition-specimen/index.html",
+      "preview": "demos/edition-specimen/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "edition-specimen",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": true,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    },
+    {
+      "slug": "turnstile-routeboard",
+      "name": "Turnstile Routeboard",
+      "category": "Управление",
+      "description": "Интерактивная учебная схема пересадок с поиском кратчайшего пути и временем",
+      "description_en": "Transit map prototype with shortest-path routing and estimated travel time",
+      "design_signature": "schematic metro lines in plum and copper",
+      "path": "demos/turnstile-routeboard/index.html",
+      "preview": "demos/turnstile-routeboard/cover.svg",
+      "status": "draft_static_checked",
+      "tests": {
+        "slug": "turnstile-routeboard",
+        "unique_id": true,
+        "literal_dom_refs": true,
+        "viewport": true,
+        "return_link": true,
+        "local_cover": false,
+        "js_parse": "not_run",
+        "browser": "not_run",
+        "keyboard": "not_run",
+        "functional": "not_run"
+      }
+    }
+  ],
+  "skills": [
+    "VibeCore instructions and active rules, manually read",
+    "frontend-design upstream SKILL.md, manually read"
+  ],
+  "notes": [
+    "Installed skills list empty. No paid services or external assets used.",
+    "No browser or actual interaction tests yet. Static checks are limited to literal IDs, viewport, return navigation and distinct slugs. Some covers intentionally only serve as catalog previews.",
+    "Main catalog still 53 items; 18 Dec batch remains separate and unpublished. Do not merge or notify until release QA and catalog integration.",
+    "Next: actual JS/browser tests and inspect layout; adapt generator for SVG previews and add catalog entries; update RU/EN in staging. Check latest main and do not overwrite prior changes. Revert by dropping unmerged staging branch; no production changes."
+  ]
+}
