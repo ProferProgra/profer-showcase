@@ -10,8 +10,18 @@ PROFILE="https://github.com/ProferProgra/ProferProgra"
 RAW="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/"
 GROUPS=[("Сайты","Websites","websites"),("Каталоги","Catalogs","catalogs"),("Аналитика","Analytics","analytics"),("Дизайн","Design","design"),("Калькуляторы","Calculators","calculators"),("Управление","Management","management"),("Документы","Documents","documents"),("Из портфолио","Portfolio selection","portfolio")]
 MOTION={"palette-lab":"palette-motion.gif","traffic-scope":"traffic-motion.gif","task-board":"task-motion.gif"}
-FEATURED=["tide-house","clay-objects","afterlight","palette-lab","traffic-scope","task-board"]
+FEATURED=["reed-loom-studio","packet-pulse","strata-walks","tide-house","clay-objects","afterlight"]
 EN={
+'reed-loom-studio':"Handweaving studio with technique guide, workshop schedule and offline plan",
+'strata-walks':"Geology education center with route selector and field guide",
+'tamarind-table':"Fictional seasonal kitchen with dietary filters and offline menu shortlist",
+'spindle-stationery':"Mechanical pencil store concept with lead-size filters and comparison",
+'packet-pulse':"Network latency dashboard with percentile analysis and CSV",
+'quiet-volume':"Educational Sabine reverberation estimator with surface absorption breakdown",
+'field-check-notebook':"Offline observation notebook with filters, editing and export",
+'fold-form-pack':"Rectangular carton dieline designer with editable dimensions and SVG export",
+'edition-specimen':"Printable specimen record with editable metadata and print layout",
+'turnstile-routeboard':"Transit map prototype with shortest-path routing and estimated travel time",
 'tide-house':'Boutique retreat website with room choice, price calculator and downloadable stay plan.',
 'clay-objects':'Ceramics storefront with product details, filters, sorting and a persistent cart.',
 'afterlight':'Music and light art festival site with agenda, favorites and demo ticket calculation.',
@@ -75,7 +85,8 @@ def projects():
         ident,name,group,kind,desc=m.groups()
         href=re.search(r"href:'([^']+)'",m.group(0))
         route=href.group(1) if href else f"lab.html?project={ident}"
-        static=f"assets/previews/{ident}.webp"
+        preview=re.search(r"preview:'([^']+)'",m.group(0))
+        static=preview.group(1) if preview else f"assets/previews/{ident}.webp"
         if group not in [g[0] for g in GROUPS] or not (ROOT/static).is_file(): raise ValueError(f"Unrecognized or missing cover: {ident}")
         if href and not (ROOT/route).is_file(): raise ValueError(f"Missing demo: {route}")
         items.append(dict(id=ident,name=name,group=group,desc=desc,url=PAGES+route,cover=static,motion=f"assets/previews/{MOTION[ident]}" if ident in MOTION else None))

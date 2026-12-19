@@ -5,21 +5,21 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/summary-dark.svg"><img src="assets/readme/summary-light.svg" width="100%" alt="Current total projects, interactive demos, and demo categories"></picture>
 
 ## Найти работу по направлению
-<div align="center"><a href="#websites">Сайты (3)</a> &nbsp;·&nbsp; <a href="#catalogs">Каталоги (7)</a> &nbsp;·&nbsp; <a href="#analytics">Аналитика (7)</a> &nbsp;·&nbsp; <a href="#design">Дизайн (8)</a> &nbsp;·&nbsp; <a href="#calculators">Калькуляторы (9)</a> &nbsp;·&nbsp; <a href="#management">Управление (7)</a> &nbsp;·&nbsp; <a href="#documents">Документы (7)</a> &nbsp;·&nbsp; <a href="#portfolio">Из портфолио (5)</a></div>
+<div align="center"><a href="#websites">Сайты (6)</a> &nbsp;·&nbsp; <a href="#catalogs">Каталоги (8)</a> &nbsp;·&nbsp; <a href="#analytics">Аналитика (8)</a> &nbsp;·&nbsp; <a href="#design">Дизайн (9)</a> &nbsp;·&nbsp; <a href="#calculators">Калькуляторы (10)</a> &nbsp;·&nbsp; <a href="#management">Управление (9)</a> &nbsp;·&nbsp; <a href="#documents">Документы (8)</a> &nbsp;·&nbsp; <a href="#portfolio">Из портфолио (5)</a></div>
 
 ## Избранные проекты
 <table>
 <tr>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/reed-loom-studio/index.html"><img width="100%" src="demos/reed-loom-studio/cover.svg" alt="Reed Loom"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/reed-loom-studio/index.html">Reed Loom</a></strong><br><sub>Сайт мастерской ручного ткачества: каталог техник, расписание и план занятия</sub></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/packet-pulse/index.html"><img width="100%" src="demos/packet-pulse/cover.svg" alt="Packet Pulse"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/packet-pulse/index.html">Packet Pulse</a></strong><br><sub>Дашборд условной задержки сети с перцентилями, фильтром и CSV</sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/strata-walks/index.html"><img width="100%" src="demos/strata-walks/cover.svg" alt="Strata Walks"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/strata-walks/index.html">Strata Walks</a></strong><br><sub>Сайт вымышленного геологического центра с выбором учебного маршрута и памяткой</sub></td>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/tide-house/index.html"><img width="100%" src="assets/previews/tide-house.webp" alt="Tide House"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/tide-house/index.html">Tide House</a></strong><br><sub>Сайт бутик-отеля: номера, впечатления, расчёт и скачивание плана отдыха.</sub></td>
+</tr>
+<tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/clay-objects/index.html"><img width="100%" src="assets/previews/clay-objects.webp" alt="Clay Objects"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/clay-objects/index.html">Clay Objects</a></strong><br><sub>Интернет-магазин керамики: карточки, фильтры, сортировка и сохраняемая корзина.</sub></td>
-</tr>
-<tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/afterlight/index.html"><img width="100%" src="assets/previews/afterlight.webp" alt="Afterlight"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/afterlight/index.html">Afterlight</a></strong><br><sub>Сайт фестиваля: расписание, избранные события и расчёт демонстрационного билета.</sub></td>
-<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=palette-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/previews/palette-lab.webp"><img width="100%" src="assets/previews/palette-motion.gif" alt="Palette Room"></picture></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=palette-lab">Palette Room</a></strong><br><sub>Подбор пары цветов и расчёт контрастности текста.</sub></td>
-</tr>
-<tr>
-<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=traffic-scope"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/previews/traffic-scope.webp"><img width="100%" src="assets/previews/traffic-motion.gif" alt="Traffic Scope"></picture></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=traffic-scope">Traffic Scope</a></strong><br><sub>Дашборд условного трафика по каналам.</sub></td>
-<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=task-board"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/previews/task-board.webp"><img width="100%" src="assets/previews/task-motion.gif" alt="Task Lane"></picture></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=task-board">Task Lane</a></strong><br><sub>Доска задач с добавлением карточек и сменой статуса.</sub></td>
 </tr>
 </table>
 
@@ -29,17 +29,17 @@
 ## Последние добавления
 Работы, которые недавно появились в публичном каталоге. Даты берутся из истории репозитория.
 
-- [Tide House](https://proferprogra.github.io/profer-showcase/demos/tide-house/index.html) — 2026-12-15
-- [Clay Objects](https://proferprogra.github.io/profer-showcase/demos/clay-objects/index.html) — 2026-12-15
-- [Afterlight](https://proferprogra.github.io/profer-showcase/demos/afterlight/index.html) — 2026-12-15
+- [Turnstile Routeboard](https://proferprogra.github.io/profer-showcase/demos/turnstile-routeboard/index.html) — 2026-12-19
+- [Tamarind Table](https://proferprogra.github.io/profer-showcase/demos/tamarind-table/index.html) — 2026-12-19
+- [Strata Walks](https://proferprogra.github.io/profer-showcase/demos/strata-walks/index.html) — 2026-12-19
 
 <a name="catalog"></a>
 ## Полный визуальный каталог
 Раскройте нужную категорию: каждая обложка и название ведут на конкретную работу.
 
 <a name="websites"></a>
-### Сайты · 3
-<details><summary>Показать 3 работ</summary>
+### Сайты · 6
+<details><summary>Показать 6 работ</summary>
 
 <table>
 <tr>
@@ -48,15 +48,19 @@
 </tr>
 <tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/afterlight/index.html"><img width="100%" src="assets/previews/afterlight.webp" alt="Afterlight"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/afterlight/index.html">Afterlight</a></strong><br><sub>Сайт фестиваля: расписание, избранные события и расчёт демонстрационного билета.</sub></td>
-<td width="50%"></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/reed-loom-studio/index.html"><img width="100%" src="demos/reed-loom-studio/cover.svg" alt="Reed Loom"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/reed-loom-studio/index.html">Reed Loom</a></strong><br><sub>Сайт мастерской ручного ткачества: каталог техник, расписание и план занятия</sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/strata-walks/index.html"><img width="100%" src="demos/strata-walks/cover.svg" alt="Strata Walks"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/strata-walks/index.html">Strata Walks</a></strong><br><sub>Сайт вымышленного геологического центра с выбором учебного маршрута и памяткой</sub></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/tamarind-table/index.html"><img width="100%" src="demos/tamarind-table/cover.svg" alt="Tamarind Table"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/tamarind-table/index.html">Tamarind Table</a></strong><br><sub>Сайт вымышленной кухни с сезонным меню, фильтром и сохранением подборки</sub></td>
 </tr>
 </table>
 
 </details>
 
 <a name="catalogs"></a>
-### Каталоги · 7
-<details><summary>Показать 7 работ</summary>
+### Каталоги · 8
+<details><summary>Показать 8 работ</summary>
 
 <table>
 <tr>
@@ -73,15 +77,15 @@
 </tr>
 <tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/forma.html"><img width="100%" src="assets/previews/forma.webp" alt="Forma Lab"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/forma.html">Forma Lab</a></strong><br><sub>Интерактивный каталог мебели: фильтры, избранное.</sub></td>
-<td width="50%"></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/spindle-stationery/index.html"><img width="100%" src="demos/spindle-stationery/cover.svg" alt="Spindle Stationery"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/spindle-stationery/index.html">Spindle Stationery</a></strong><br><sub>Концепт магазина механических карандашей: фильтры толщины и сравнение характеристик</sub></td>
 </tr>
 </table>
 
 </details>
 
 <a name="analytics"></a>
-### Аналитика · 7
-<details><summary>Показать 7 работ</summary>
+### Аналитика · 8
+<details><summary>Показать 8 работ</summary>
 
 <table>
 <tr>
@@ -98,15 +102,15 @@
 </tr>
 <tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/pulse.html"><img width="100%" src="assets/previews/pulse.webp" alt="Pulse Ledger"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/pulse.html">Pulse Ledger</a></strong><br><sub>Бюджет, график и управление операциями.</sub></td>
-<td width="50%"></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/packet-pulse/index.html"><img width="100%" src="demos/packet-pulse/cover.svg" alt="Packet Pulse"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/packet-pulse/index.html">Packet Pulse</a></strong><br><sub>Дашборд условной задержки сети с перцентилями, фильтром и CSV</sub></td>
 </tr>
 </table>
 
 </details>
 
 <a name="design"></a>
-### Дизайн · 8
-<details><summary>Показать 8 работ</summary>
+### Дизайн · 9
+<details><summary>Показать 9 работ</summary>
 
 <table>
 <tr>
@@ -125,13 +129,17 @@
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=layout-play"><img width="100%" src="assets/previews/layout-play.webp" alt="Layout Field"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=layout-play">Layout Field</a></strong><br><sub>Настройка модульной сетки, отступов и размера элементов.</sub></td>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/brand.html"><img width="100%" src="assets/previews/brand.webp" alt="Brand Atelier"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/brand.html">Brand Atelier</a></strong><br><sub>Лаборатория айдентики, компонентов и CSS-токенов.</sub></td>
 </tr>
+<tr>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/fold-form-pack/index.html"><img width="100%" src="demos/fold-form-pack/cover.svg" alt="Fold Form"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/fold-form-pack/index.html">Fold Form</a></strong><br><sub>Интерактивный конструктор выкройки прямоугольной коробки с SVG-экспортом</sub></td>
+<td width="50%"></td>
+</tr>
 </table>
 
 </details>
 
 <a name="calculators"></a>
-### Калькуляторы · 9
-<details><summary>Показать 9 работ</summary>
+### Калькуляторы · 10
+<details><summary>Показать 10 работ</summary>
 
 <table>
 <tr>
@@ -152,15 +160,15 @@
 </tr>
 <tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=asset-spacing"><img width="100%" src="assets/previews/asset-spacing.webp" alt="Grid Measure"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=asset-spacing">Grid Measure</a></strong><br><sub>Расчёт ширины колонок адаптивной сетки макета.</sub></td>
-<td width="50%"></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/quiet-volume/index.html"><img width="100%" src="demos/quiet-volume/cover.svg" alt="Quiet Volume"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/quiet-volume/index.html">Quiet Volume</a></strong><br><sub>Учебный калькулятор времени реверберации по формуле Сэбина</sub></td>
 </tr>
 </table>
 
 </details>
 
 <a name="management"></a>
-### Управление · 7
-<details><summary>Показать 7 работ</summary>
+### Управление · 9
+<details><summary>Показать 9 работ</summary>
 
 <table>
 <tr>
@@ -177,6 +185,10 @@
 </tr>
 <tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=qa-board"><img width="100%" src="assets/previews/qa-board.webp" alt="QA Checklist"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=qa-board">QA Checklist</a></strong><br><sub>Управление замечаниями по качеству прототипа.</sub></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/field-check-notebook/index.html"><img width="100%" src="demos/field-check-notebook/cover.svg" alt="Field Check"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/field-check-notebook/index.html">Field Check</a></strong><br><sub>Локальный журнал учебных наблюдений с фильтром, редактированием и экспортом</sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/turnstile-routeboard/index.html"><img width="100%" src="demos/turnstile-routeboard/cover.svg" alt="Turnstile Routeboard"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/turnstile-routeboard/index.html">Turnstile Routeboard</a></strong><br><sub>Интерактивная учебная схема пересадок с поиском кратчайшего пути и временем</sub></td>
 <td width="50%"></td>
 </tr>
 </table>
@@ -184,8 +196,8 @@
 </details>
 
 <a name="documents"></a>
-### Документы · 7
-<details><summary>Показать 7 работ</summary>
+### Документы · 8
+<details><summary>Показать 8 работ</summary>
 
 <table>
 <tr>
@@ -202,7 +214,7 @@
 </tr>
 <tr>
 <td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/brief.html"><img width="100%" src="assets/previews/brief.webp" alt="Brief Studio"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/brief.html">Brief Studio</a></strong><br><sub>Конфигуратор проекта и предварительная оценка.</sub></td>
-<td width="50%"></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/edition-specimen/index.html"><img width="100%" src="demos/edition-specimen/cover.svg" alt="Edition Specimen"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/edition-specimen/index.html">Edition Specimen</a></strong><br><sub>Генератор печатного паспорта музейного экспоната с локальным заполнением и печатью</sub></td>
 </tr>
 </table>
 

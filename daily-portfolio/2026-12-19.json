@@ -1,7 +1,7 @@
 {
   "id": "profer-portfolio-2026-12-19",
   "date": "2026-12-19",
-  "status": "drafts_browser_and_catalog_pending",
+  "status": "catalog_integrated_mock_dom_pass_browser_pending",
   "base_sha": "cef977999386b7d106137355ab0a3b516347fb2a",
   "target": 10,
   "prepared_drafts": 10,
@@ -17,7 +17,7 @@
       "design_signature": "woven textile, forest green and editorial specimen",
       "path": "demos/reed-loom-studio/index.html",
       "preview": "demos/reed-loom-studio/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "reed-loom-studio",
         "unique_id": true,
@@ -27,12 +27,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 10.58,
         "panel_text_contrast": 9.06,
         "focus_color_against_base": 5.26,
         "cover_blob_present": true,
-        "cover_embedded_in_work": true
+        "cover_embedded_in_work": true,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -44,7 +45,7 @@
       "design_signature": "geological strata, landscape contour and route cards",
       "path": "demos/strata-walks/index.html",
       "preview": "demos/strata-walks/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "strata-walks",
         "unique_id": true,
@@ -54,12 +55,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 11.19,
         "panel_text_contrast": 8.85,
         "focus_color_against_base": 5.59,
         "cover_blob_present": true,
-        "cover_embedded_in_work": true
+        "cover_embedded_in_work": true,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -71,7 +73,7 @@
       "design_signature": "lavender menu folio, abstract citrus illustration",
       "path": "demos/tamarind-table/index.html",
       "preview": "demos/tamarind-table/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "tamarind-table",
         "unique_id": true,
@@ -81,12 +83,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 12.81,
         "panel_text_contrast": 10.44,
         "focus_color_against_base": 7.65,
         "cover_blob_present": true,
-        "cover_embedded_in_work": true
+        "cover_embedded_in_work": true,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -98,7 +101,7 @@
       "design_signature": "technical pencil elevations and blue product dossier",
       "path": "demos/spindle-stationery/index.html",
       "preview": "demos/spindle-stationery/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "spindle-stationery",
         "unique_id": true,
@@ -108,12 +111,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 11.43,
         "panel_text_contrast": 9.79,
         "focus_color_against_base": 5.67,
         "cover_blob_present": true,
-        "cover_embedded_in_work": true
+        "cover_embedded_in_work": true,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -125,7 +129,7 @@
       "design_signature": "waveform technical instrument with segmented chart",
       "path": "demos/packet-pulse/index.html",
       "preview": "demos/packet-pulse/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "packet-pulse",
         "unique_id": true,
@@ -135,12 +139,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 12.04,
         "panel_text_contrast": 10.48,
         "focus_color_against_base": 5.9,
         "cover_blob_present": true,
-        "cover_embedded_in_work": false
+        "cover_embedded_in_work": false,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -152,7 +157,7 @@
       "design_signature": "architectural room axonometry and acoustic waves",
       "path": "demos/quiet-volume/index.html",
       "preview": "demos/quiet-volume/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "quiet-volume",
         "unique_id": true,
@@ -162,12 +167,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 12.03,
         "panel_text_contrast": 10.02,
         "focus_color_against_base": 5.84,
         "cover_blob_present": true,
-        "cover_embedded_in_work": true
+        "cover_embedded_in_work": true,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -179,7 +185,7 @@
       "design_signature": "field notebook with leaves and observation marks",
       "path": "demos/field-check-notebook/index.html",
       "preview": "demos/field-check-notebook/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "field-check-notebook",
         "unique_id": true,
@@ -189,12 +195,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 11.15,
         "panel_text_contrast": 9.24,
         "focus_color_against_base": 6.06,
         "cover_blob_present": true,
-        "cover_embedded_in_work": false
+        "cover_embedded_in_work": false,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -206,7 +213,7 @@
       "design_signature": "folded carton net, engineering teal and white",
       "path": "demos/fold-form-pack/index.html",
       "preview": "demos/fold-form-pack/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "fold-form-pack",
         "unique_id": true,
@@ -216,12 +223,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 10.48,
         "panel_text_contrast": 8.84,
         "focus_color_against_base": 5.23,
         "cover_blob_present": true,
-        "cover_embedded_in_work": false
+        "cover_embedded_in_work": false,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -233,7 +241,7 @@
       "design_signature": "archive specimen label with engraved silhouette",
       "path": "demos/edition-specimen/index.html",
       "preview": "demos/edition-specimen/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "edition-specimen",
         "unique_id": true,
@@ -243,12 +251,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 11.68,
         "panel_text_contrast": 9.87,
         "focus_color_against_base": 5.98,
         "cover_blob_present": true,
-        "cover_embedded_in_work": true
+        "cover_embedded_in_work": true,
+        "functional_mock_dom": "pass"
       }
     },
     {
@@ -260,7 +269,7 @@
       "design_signature": "schematic metro lines in plum and copper",
       "path": "demos/turnstile-routeboard/index.html",
       "preview": "demos/turnstile-routeboard/cover.svg",
-      "status": "draft_static_checked",
+      "status": "draft_mock_dom_checked",
       "tests": {
         "slug": "turnstile-routeboard",
         "unique_id": true,
@@ -270,12 +279,13 @@
         "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run",
+        "functional": "mock_dom_only",
         "base_text_contrast": 11.57,
         "panel_text_contrast": 9.31,
         "focus_color_against_base": 5.12,
         "cover_blob_present": true,
-        "cover_embedded_in_work": false
+        "cover_embedded_in_work": false,
+        "functional_mock_dom": "pass"
       }
     }
   ],
@@ -288,7 +298,8 @@
     "No browser or actual interaction tests yet. Static checks are limited to literal IDs, viewport, return navigation and distinct slugs. Some covers intentionally only serve as catalog previews.",
     "Main catalog still 53 items; 18 Dec batch remains separate and unpublished. Do not merge or notify until release QA and catalog integration.",
     "Next: actual JS/browser tests and inspect layout; adapt generator for SVG previews and add catalog entries; update RU/EN in staging. Check latest main and do not overwrite prior changes. Revert by dropping unmerged staging branch; no production changes.",
-    "Read back all 20 files by immutable commit; checked SVG closing tag, JavaScript parse with Function constructor, calculated WCAG contrast for base text, panel text and focus color against base. Corrected Fold Form flap geometry and parsed its revised script. No browser or end-to-end tests yet; local Chromium is installed but raw.githubusercontent.com fails DNS in current environment. Catalog integration and real browser QA pending. Previous-day batch still separate, no completion event."
+    "Read back all 20 files by immutable commit; checked SVG closing tag, JavaScript parse with Function constructor, calculated WCAG contrast for base text, panel text and focus color against base. Corrected Fold Form flap geometry and parsed its revised script. No browser or end-to-end tests yet; local Chromium is installed but raw.githubusercontent.com fails DNS in current environment. Catalog integration and real browser QA pending. Previous-day batch still separate, no completion event.",
+    "Publication pass: all 10 immutable HTML blobs passed independent mock-DOM interaction assertions (filters, calculations, edit/delete, routing, exports and print invocation). Not browser QA. Added 10 unique IDs to staging catalog, SVG previews, RU/EN and count strips. Generator not executed. Pending real browser/keyboard/responsive/visual QA and publication. Main unchanged."
   ],
   "artifacts": [
     {
@@ -372,5 +383,16 @@
       "blob_sha": "753ca74c2cc402cddb970f4a3224507d0ee4fd7f"
     }
   ],
-  "artifact_commit": "882713837ebd0a34f663d5b3772d843ff92297e4"
+  "artifact_commit": "882713837ebd0a34f663d5b3772d843ff92297e4",
+  "integration": {
+    "existing_demo_count": 48,
+    "added": 10,
+    "staging_demo_count": 58,
+    "staging_total": 63,
+    "catalog_runtime": "pass",
+    "gallery_js_parse": "pass",
+    "readme_coverage": "pass",
+    "generator_execution": "not_run",
+    "browser": "not_run"
+  }
 }

@@ -56,6 +56,18 @@ P('tide-house','Tide House','Сайты','existing','Сайт бутик-оте�
 P('clay-objects','Clay Objects','Сайты','existing','Интернет-магазин керамики: карточки, фильтры, сортировка и сохраняемая корзина.','#172bc4','#f5f2ed',{href:'demos/clay-objects/index.html'}),
 P('afterlight','Afterlight','Сайты','existing','Сайт фестиваля: расписание, избранные события и расчёт демонстрационного билета.','#f1462e','#171716',{href:'demos/afterlight/index.html'})
 ];
-const PROJECTS=[...WEBSITES,...ORIGINAL,...DATA];
+const DAILY_20261219=[
+P('reed-loom-studio','Reed Loom','Сайты','existing','Сайт мастерской ручного ткачества: каталог техник, расписание и план занятия','#bfd5ca','#243b35',{href:'demos/reed-loom-studio/index.html',preview:'demos/reed-loom-studio/cover.svg'}),
+P('strata-walks','Strata Walks','Сайты','existing','Сайт вымышленного геологического центра с выбором учебного маршрута и памяткой','#bfd5ca','#243b35',{href:'demos/strata-walks/index.html',preview:'demos/strata-walks/cover.svg'}),
+P('tamarind-table','Tamarind Table','Сайты','existing','Сайт вымышленной кухни с сезонным меню, фильтром и сохранением подборки','#bfd5ca','#243b35',{href:'demos/tamarind-table/index.html',preview:'demos/tamarind-table/cover.svg'}),
+P('spindle-stationery','Spindle Stationery','Каталоги','existing','Концепт магазина механических карандашей: фильтры толщины и сравнение характеристик','#bfd5ca','#243b35',{href:'demos/spindle-stationery/index.html',preview:'demos/spindle-stationery/cover.svg'}),
+P('packet-pulse','Packet Pulse','Аналитика','existing','Дашборд условной задержки сети с перцентилями, фильтром и CSV','#bfd5ca','#243b35',{href:'demos/packet-pulse/index.html',preview:'demos/packet-pulse/cover.svg'}),
+P('quiet-volume','Quiet Volume','Калькуляторы','existing','Учебный калькулятор времени реверберации по формуле Сэбина','#bfd5ca','#243b35',{href:'demos/quiet-volume/index.html',preview:'demos/quiet-volume/cover.svg'}),
+P('field-check-notebook','Field Check','Управление','existing','Локальный журнал учебных наблюдений с фильтром, редактированием и экспортом','#bfd5ca','#243b35',{href:'demos/field-check-notebook/index.html',preview:'demos/field-check-notebook/cover.svg'}),
+P('fold-form-pack','Fold Form','Дизайн','existing','Интерактивный конструктор выкройки прямоугольной коробки с SVG-экспортом','#bfd5ca','#243b35',{href:'demos/fold-form-pack/index.html',preview:'demos/fold-form-pack/cover.svg'}),
+P('edition-specimen','Edition Specimen','Документы','existing','Генератор печатного паспорта музейного экспоната с локальным заполнением и печатью','#bfd5ca','#243b35',{href:'demos/edition-specimen/index.html',preview:'demos/edition-specimen/cover.svg'}),
+P('turnstile-routeboard','Turnstile Routeboard','Управление','existing','Интерактивная учебная схема пересадок с поиском кратчайшего пути и временем','#bfd5ca','#243b35',{href:'demos/turnstile-routeboard/index.html',preview:'demos/turnstile-routeboard/cover.svg'})
+];
+const PROJECTS=[...DAILY_20261219,...WEBSITES,...ORIGINAL,...DATA];
 if(typeof module!=='undefined')module.exports={PROJECTS,DATA};
 
