@@ -24,11 +24,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": true,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 10.58,
+        "panel_text_contrast": 9.06,
+        "focus_color_against_base": 5.26,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": true
       }
     },
     {
@@ -47,11 +51,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": true,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 11.19,
+        "panel_text_contrast": 8.85,
+        "focus_color_against_base": 5.59,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": true
       }
     },
     {
@@ -70,11 +78,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": true,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 12.81,
+        "panel_text_contrast": 10.44,
+        "focus_color_against_base": 7.65,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": true
       }
     },
     {
@@ -93,11 +105,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": true,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 11.43,
+        "panel_text_contrast": 9.79,
+        "focus_color_against_base": 5.67,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": true
       }
     },
     {
@@ -116,11 +132,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": false,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 12.04,
+        "panel_text_contrast": 10.48,
+        "focus_color_against_base": 5.9,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": false
       }
     },
     {
@@ -139,11 +159,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": true,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 12.03,
+        "panel_text_contrast": 10.02,
+        "focus_color_against_base": 5.84,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": true
       }
     },
     {
@@ -162,11 +186,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": false,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 11.15,
+        "panel_text_contrast": 9.24,
+        "focus_color_against_base": 6.06,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": false
       }
     },
     {
@@ -185,11 +213,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": false,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 10.48,
+        "panel_text_contrast": 8.84,
+        "focus_color_against_base": 5.23,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": false
       }
     },
     {
@@ -208,11 +240,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": true,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 11.68,
+        "panel_text_contrast": 9.87,
+        "focus_color_against_base": 5.98,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": true
       }
     },
     {
@@ -231,11 +267,15 @@
         "literal_dom_refs": true,
         "viewport": true,
         "return_link": true,
-        "local_cover": false,
-        "js_parse": "not_run",
+        "js_parse": "pass",
         "browser": "not_run",
         "keyboard": "not_run",
-        "functional": "not_run"
+        "functional": "not_run",
+        "base_text_contrast": 11.57,
+        "panel_text_contrast": 9.31,
+        "focus_color_against_base": 5.12,
+        "cover_blob_present": true,
+        "cover_embedded_in_work": false
       }
     }
   ],
@@ -247,6 +287,90 @@
     "Installed skills list empty. No paid services or external assets used.",
     "No browser or actual interaction tests yet. Static checks are limited to literal IDs, viewport, return navigation and distinct slugs. Some covers intentionally only serve as catalog previews.",
     "Main catalog still 53 items; 18 Dec batch remains separate and unpublished. Do not merge or notify until release QA and catalog integration.",
-    "Next: actual JS/browser tests and inspect layout; adapt generator for SVG previews and add catalog entries; update RU/EN in staging. Check latest main and do not overwrite prior changes. Revert by dropping unmerged staging branch; no production changes."
-  ]
+    "Next: actual JS/browser tests and inspect layout; adapt generator for SVG previews and add catalog entries; update RU/EN in staging. Check latest main and do not overwrite prior changes. Revert by dropping unmerged staging branch; no production changes.",
+    "Read back all 20 files by immutable commit; checked SVG closing tag, JavaScript parse with Function constructor, calculated WCAG contrast for base text, panel text and focus color against base. Corrected Fold Form flap geometry and parsed its revised script. No browser or end-to-end tests yet; local Chromium is installed but raw.githubusercontent.com fails DNS in current environment. Catalog integration and real browser QA pending. Previous-day batch still separate, no completion event."
+  ],
+  "artifacts": [
+    {
+      "path": "demos/reed-loom-studio/index.html",
+      "blob_sha": "3dafe146e78c518ab940407d42920e239d2f5b6a"
+    },
+    {
+      "path": "demos/reed-loom-studio/cover.svg",
+      "blob_sha": "9fe860d2905cae74d0a6e6643622c54963d45467"
+    },
+    {
+      "path": "demos/strata-walks/index.html",
+      "blob_sha": "8af5ff4ac406b7dcad994997b69f3e330f281d5d"
+    },
+    {
+      "path": "demos/strata-walks/cover.svg",
+      "blob_sha": "d08ddf384c7c6f7069707e904eca5d219dba6fa8"
+    },
+    {
+      "path": "demos/tamarind-table/index.html",
+      "blob_sha": "3faf273ee91fe61eaec9a0ec1fb1886e1f96105a"
+    },
+    {
+      "path": "demos/tamarind-table/cover.svg",
+      "blob_sha": "6fd8ec2f3af52f9b2bbb430e38c08e30656213e0"
+    },
+    {
+      "path": "demos/spindle-stationery/index.html",
+      "blob_sha": "cdf4b978237379607c5cef33e468c6c17a10729c"
+    },
+    {
+      "path": "demos/spindle-stationery/cover.svg",
+      "blob_sha": "93098a34eb36243ec47445147835e731b8c746df"
+    },
+    {
+      "path": "demos/packet-pulse/index.html",
+      "blob_sha": "960c818a2780c81544bba546763c769026e80c00"
+    },
+    {
+      "path": "demos/packet-pulse/cover.svg",
+      "blob_sha": "7bbc053bcdbd197648ebe5ab5714c07f2a094fad"
+    },
+    {
+      "path": "demos/quiet-volume/index.html",
+      "blob_sha": "f1cb2396bad07e73dc189156f14f79c736005eeb"
+    },
+    {
+      "path": "demos/quiet-volume/cover.svg",
+      "blob_sha": "e117c0035a95a142f18d28d6b1b645174f2f41d2"
+    },
+    {
+      "path": "demos/field-check-notebook/index.html",
+      "blob_sha": "1279a2766c52026333264522a7df84022cfe8ba6"
+    },
+    {
+      "path": "demos/field-check-notebook/cover.svg",
+      "blob_sha": "07dd8132df5819a10d30539da378ff736ad40402"
+    },
+    {
+      "path": "demos/fold-form-pack/index.html",
+      "blob_sha": "4c2a54ae2c218ae5c45c0f6c01f32440da3215e4"
+    },
+    {
+      "path": "demos/fold-form-pack/cover.svg",
+      "blob_sha": "4ece26f3ca9b96edc12056773f35a64e0d11ac35"
+    },
+    {
+      "path": "demos/edition-specimen/index.html",
+      "blob_sha": "442ed2e88d8b8d964a5239903e9272d9850a0824"
+    },
+    {
+      "path": "demos/edition-specimen/cover.svg",
+      "blob_sha": "6affa49a9639dff69d7611503bd0a7ed1222a8d6"
+    },
+    {
+      "path": "demos/turnstile-routeboard/index.html",
+      "blob_sha": "349a414b91bb0045bec9c5406875c8e7847a2cd0"
+    },
+    {
+      "path": "demos/turnstile-routeboard/cover.svg",
+      "blob_sha": "753ca74c2cc402cddb970f4a3224507d0ee4fd7f"
+    }
+  ],
+  "artifact_commit": "882713837ebd0a34f663d5b3772d843ff92297e4"
 }
