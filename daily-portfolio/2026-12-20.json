@@ -1,0 +1,242 @@
+{
+  "task_id": "profer-portfolio-2026-12-20",
+  "date": "2026-12-20",
+  "timezone": "Europe/Moscow",
+  "status": "staged_browser_and_catalog_pending",
+  "base_commit": "9358274b2d8d41c0b1f0a7a752f8247cf6ffa96b",
+  "source_tree": "6ff52f6f38784c3b3ca30acb15ffc4f40b34e029",
+  "projects": [
+    {
+      "id": "fern-index-nursery",
+      "name": "Fern Index",
+      "group": "Сайты",
+      "description": "Питомник растений с подбором видов по освещению и влажности.",
+      "description_en": "Plant nursery with a light and humidity selector.",
+      "path": "demos/fern-index-nursery/index.html",
+      "cover": "assets/previews/fern-index-nursery.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Select mid/high and confirm Нефролепис; change both selects using keyboard.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "2340142ea3765c531119e40097cf4c9b6bda2d8b",
+      "cover_blob_sha": "9b8f814108d81b89c067e56e873818c085d12b2f"
+    },
+    {
+      "id": "echo-archive-radio",
+      "name": "Echo Archive",
+      "group": "Сайты",
+      "description": "Архив вымышленных радиопередач с фильтром эпох и локальным списком прослушивания.",
+      "description_en": "Editorial radio archive with era filter and a listening queue.",
+      "path": "demos/echo-archive-radio/index.html",
+      "cover": "assets/previews/echo-archive-radio.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Filter 1980s, add Cassette 12, reload, export and clear.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "40ff7d4968e34ee65c25673289981f818b79bf67",
+      "cover_blob_sha": "a4394f51ecb716b93ee90b2eec5a1267b7f9f656"
+    },
+    {
+      "id": "chalkline-boulder-club",
+      "name": "Chalkline",
+      "group": "Сайты",
+      "description": "Сайт вымышленного боулдеринг-клуба с подбором учебного занятия.",
+      "description_en": "Bouldering club concept with a session recommendation planner.",
+      "path": "demos/chalkline-boulder-club/index.html",
+      "cover": "assets/previews/chalkline-boulder-club.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Change experience and duration; confirm blocks total 90 minutes and TXT export.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "9a4fb166c9bcf266a832571e235a0ac06d864e94",
+      "cover_blob_sha": "678c672a9313484915d18e847886c30c7e2c4039"
+    },
+    {
+      "id": "steep-ritual-tea",
+      "name": "Steep Ritual",
+      "group": "Каталоги",
+      "description": "Витрина чайных купажей с фильтром и локальной корзиной.",
+      "description_en": "Tea storefront with filter, quantity controls and a sample basket.",
+      "path": "demos/steep-ritual-tea/index.html",
+      "cover": "assets/previews/steep-ritual-tea.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Filter green, add Jade Mist twice, verify 1080 ₽, remove one and reset.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "fa8e2dd2efc333570259198f1565725b649274e8",
+      "cover_blob_sha": "50c3cd4493c30cf1f581ca1d4e31481ede40e1b3"
+    },
+    {
+      "id": "harbor-cargo-insight",
+      "name": "Harbor Insight",
+      "group": "Аналитика",
+      "description": "Дашборд условного грузооборота с выбором периода и экспортом CSV.",
+      "description_en": "Sample cargo throughput dashboard with period comparison and CSV.",
+      "path": "demos/harbor-cargo-insight/index.html",
+      "cover": "assets/previews/harbor-cargo-insight.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Select North and last 3 months: sum 4860; export CSV has three rows.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "9a31c825c0fb4ec348db1bb1c68241b4e849099d",
+      "cover_blob_sha": "58b8d78d9597f94911705b4aa920badae1234ec5"
+    },
+    {
+      "id": "luma-room-lighting",
+      "name": "Luma Room",
+      "group": "Калькуляторы",
+      "description": "Учебный расчёт количества светильников по площади и освещённости.",
+      "description_en": "Educational luminaire count calculator with an explicit simplified model.",
+      "path": "demos/luma-room-lighting/index.html",
+      "cover": "assets/previews/luma-room-lighting.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Initial result 9; change flux to 2000 -> 5; invalid zero must not produce Infinity.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "c6756c076864a74e622abeb09f0ac20ba1712237",
+      "cover_blob_sha": "70841ad90e8954a5cf283b7de8624e01d825a2a5"
+    },
+    {
+      "id": "presscheck-proof-sheet",
+      "name": "Presscheck",
+      "group": "Документы",
+      "description": "Чек-лист допечатной проверки с выгрузкой отчёта и статусом готовности.",
+      "description_en": "Print-preflight checklist with progress and a downloadable report.",
+      "path": "demos/presscheck-proof-sheet/index.html",
+      "cover": "assets/previews/presscheck-proof-sheet.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Check all 8 then export; uncheck one and verify 7/8; reset.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "9da371acebe5bfc10f94ef65722087b5340fd1e2",
+      "cover_blob_sha": "c9d51713852ba80054d648ee9642491f0762a0ec"
+    },
+    {
+      "id": "mono-mark-laboratory",
+      "name": "Mono Mark",
+      "group": "Дизайн",
+      "description": "Конструктор геометрического знака с цветом, поворотом и экспортом SVG.",
+      "description_en": "Geometric mark generator with rotation, palette and SVG export.",
+      "path": "demos/mono-mark-laboratory/index.html",
+      "cover": "assets/previews/mono-mark-laboratory.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Select petals, change rotation and both colors; download SVG and inspect visual match.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "8883ae87b56ded82c2981660250e9e304630d73d",
+      "cover_blob_sha": "bd33b5f43464d9efc33a24a431df1b6875cebf07"
+    },
+    {
+      "id": "seed-cycle-deck",
+      "name": "Seed Cycle",
+      "group": "Документы",
+      "description": "Интерактивная презентация условного проекта восстановления городской зелени.",
+      "description_en": "Interactive presentation for a fictional urban greening initiative.",
+      "path": "demos/seed-cycle-deck/index.html",
+      "cover": "assets/previews/seed-cycle-deck.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Navigate 6 slides using buttons and arrow keys; check end states; download outline.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "fbfc0cdddb15abf138a6daaf2aac75ef3f59a8a6",
+      "cover_blob_sha": "cdb873f6545170c4a13c92997a551294735d6fcb"
+    },
+    {
+      "id": "tempo-focus-session",
+      "name": "Tempo Desk",
+      "group": "Управление",
+      "description": "Таймер фокус-сессий с паузой, сбросом и журналом завершений.",
+      "description_en": "Focus session timer with pause, reset and completed-session log.",
+      "path": "demos/tempo-focus-session/index.html",
+      "cover": "assets/previews/tempo-focus-session.svg",
+      "checks": {
+        "unique_ids": true,
+        "anchors": true,
+        "viewport": true,
+        "return_link": true,
+        "cover_reference": true,
+        "no_remote_resources": true
+      },
+      "acceptance_scenario": "Use 1-minute demo, pause/resume, confirm exactly one completed log entry, reset and export.",
+      "status": "authored_static_checks_passed_browser_pending",
+      "html_blob_sha": "eab0a58996699bed3809d3bd58fc20757c64f9e5",
+      "cover_blob_sha": "269d3f2d36d1bf7f468c77f64bd445dfb1543b7a"
+    }
+  ],
+  "counts": {
+    "created": 10,
+    "websites": 3,
+    "other": 7,
+    "static_checks": 10,
+    "browser_verified": 0,
+    "published": 0
+  },
+  "skills_read": [
+    "VibeCore AGENTS.md",
+    "VibeCore rules/rules.json",
+    "VibeCore skills/vibecore/SKILL.md",
+    "VibeCore docs/ALTERNATIVE_SEARCH.md",
+    "anthropics/skills frontend-design/SKILL.md"
+  ],
+  "limitations": [
+    "Installed skill registry empty; instructions applied manually.",
+    "No JavaScript execution, rendered browser, contrast audit or keyboard testing yet.",
+    "Catalog, README and profile unchanged pending publication pass.",
+    "No Telegram completion event."
+  ],
+  "next": "Verify these exact blobs and browser interactions, reconcile main HEAD, integrate SVG cover support and catalog metadata, run renderer, verify and publish exactly 10 new works only after readiness. Preserve prior pending batches. Rollback: leave main unchanged; staging commit may be reverted without force."
+}
