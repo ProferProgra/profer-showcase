@@ -20,7 +20,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Select mid/high and confirm Нефролепис; change both selects using keyboard.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -41,7 +43,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Filter 1980s, add Cassette 12, reload, export and clear.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -62,7 +66,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Change experience and duration; confirm blocks total 90 minutes and TXT export.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -83,7 +89,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Filter green, add Jade Mist twice, verify 1080 ₽, remove one and reset.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -104,7 +112,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Select North and last 3 months: sum 4860; export CSV has three rows.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -125,7 +135,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Initial result 9; change flux to 2000 -> 5; invalid zero must not produce Infinity.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -146,7 +158,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Check all 8 then export; uncheck one and verify 7/8; reset.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -167,7 +181,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Select petals, change rotation and both colors; download SVG and inspect visual match.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -188,7 +204,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Navigate 6 slides using buttons and arrow keys; check end states; download outline.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -209,7 +227,9 @@
         "viewport": true,
         "return_link": true,
         "cover_reference": true,
-        "no_remote_resources": true
+        "no_remote_resources": true,
+        "javascript_syntax": true,
+        "remote_blob_sha_verified": true
       },
       "acceptance_scenario": "Use 1-minute demo, pause/resume, confirm exactly one completed log entry, reset and export.",
       "status": "authored_static_checks_passed_browser_pending",
@@ -223,7 +243,9 @@
     "other": 7,
     "static_checks": 10,
     "browser_verified": 0,
-    "published": 0
+    "published": 0,
+    "javascript_syntax": 10,
+    "remote_blob_pairs_verified": 10
   },
   "skills_read": [
     "VibeCore AGENTS.md",
@@ -234,9 +256,10 @@
   ],
   "limitations": [
     "Installed skill registry empty; instructions applied manually.",
-    "No JavaScript execution, rendered browser, contrast audit or keyboard testing yet.",
+    "JavaScript syntax compiled via V8, but no execution of DOM functionality, rendered browser, contrast audit or keyboard testing yet.",
     "Catalog, README and profile unchanged pending publication pass.",
     "No Telegram completion event."
   ],
-  "next": "Verify these exact blobs and browser interactions, reconcile main HEAD, integrate SVG cover support and catalog metadata, run renderer, verify and publish exactly 10 new works only after readiness. Preserve prior pending batches. Rollback: leave main unchanged; staging commit may be reverted without force."
+  "next": "Verify these exact blobs and browser interactions, reconcile main HEAD, integrate SVG cover support and catalog metadata, run renderer, verify and publish exactly 10 new works only after readiness. Preserve prior pending batches. Rollback: leave main unchanged; staging commit may be reverted without force.",
+  "verification_commit": "5182fd74ce0a64547fc08a3b59e6652375bed9e6"
 }
